@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hashibur Reza Kallol — Mac OS X Leopard Portfolio</title>
+  <meta name="description" content="Interactive Mac OS X Leopard (10.5) themed archival portfolio for Bangladeshi film director, journalist, media executive, writer, and poet Hashibur Reza Kallol." />
+  <meta property="og:title" content="Hashibur Reza Kallol — Mac OS X Leopard Portfolio" />
+  <meta property="og:description" content="Explore the filmography, media leadership, music &amp; lyrics, and literary archive of Hashibur Reza Kallol in an interactive Mac OS X 10.5 Leopard desktop." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Hashibur Reza Kallol — Mac OS X Leopard Portfolio" />
+  <meta name="twitter:description" content="Interactive Mac OS X Leopard (10.5) archival portfolio for Hashibur Reza Kallol." />
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/finder.svg" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/leopard-theme.css" />
+  <link rel="stylesheet" href="./css/apps.css" />
+</head>
+<body class="leopard-desktop">
+  <!-- Translucent Top Menu Bar -->
+  <header class="menu-bar" role="banner" aria-label="System Menu Bar">
+    <nav class="menu-bar-left" aria-label="Application Menus">
+      <div class="menu-item-wrap" data-menu="apple">
+        <button type="button" class="menu-trigger apple-btn" aria-haspopup="true" aria-expanded="false" aria-label="Apple Menu">
+          <img
+            src="./assets/apple-logo.png"
+            alt="Apple Menu"
+            class="apple-logo-img"
+            onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='./assets/apple-logo.svg';this.classList.add('is-svg-dark');}else{this.style.display='none';this.nextElementSibling.style.display='inline';}"
+          />
+          <span class="apple-mark" style="display:none;" aria-hidden="true"></span>
+        </button>
+        <div class="menu-dropdown" role="menu">
+          <button type="button" class="dropdown-item" role="menuitem" data-action="about-mac">About This Mac</button>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="open-preferences">System Preferences…</button>
+          <div class="dropdown-sep" role="separator"></div>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="open-app" data-app="finder">Finder</button>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="open-app" data-app="preview">Preview</button>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="open-app" data-app="safari">Safari</button>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="open-app" data-app="mail">Mail (kallolreza@gmail.com)</button>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="open-app" data-app="terminal">Terminal</button>
+          <div class="dropdown-sep" role="separator"></div>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="power-sleep">Sleep</button>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="power-restart">Restart…</button>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="power-shutdown">Shut Down…</button>
+          <div class="dropdown-sep" role="separator"></div>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="power-logout">Log Out Guest…</button>
+        </div>
+      </div>
+
+      <div class="menu-item-wrap" data-menu="app">
+        <button type="button" class="menu-trigger active-app-name" id="active-app-label" aria-haspopup="true" aria-expanded="false">Finder</button>
+        <div class="menu-dropdown" role="menu">
+          <button type="button" class="dropdown-item" role="menuitem" data-action="about-portfolio">About Hashibur Reza Kallol</button>
+          <div class="dropdown-sep" role="separator"></div>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="close-active">Close Active Window</button>
+        </div>
+      </div>
+
+      <div class="menu-item-wrap" data-menu="file">
+        <button type="button" class="menu-trigger" aria-haspopup="true" aria-expanded="false">File</button>
+        <div class="menu-dropdown" role="menu">
+          <button type="button" class="dropdown-item" role="menuitem" data-action="new-finder">New Finder Window</button>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="new-folder">New Folder (⇧⌘N)</button>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="get-info-active">Get Info (⌘I)</button>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="open-app" data-app="preview">Open Preview</button>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="open-app" data-app="mail">Email Hashibur Reza Kallol…</button>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="toggle-editor">Toggle Portfolio Editor (⌘E)</button>
+          <div class="dropdown-sep" role="separator"></div>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="undo-trash">Undo Move to Trash (⌘Z)</button>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="close-active">Close Window</button>
+        </div>
+      </div>
+
+      <div class="menu-item-wrap" data-menu="view">
+        <button type="button" class="menu-trigger" aria-haspopup="true" aria-expanded="false">View</button>
+        <div class="menu-dropdown" role="menu">
+          <button type="button" class="dropdown-item" role="menuitem" data-action="finder-view" data-view="icons">as Icons</button>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="finder-view" data-view="list">as List</button>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="finder-view" data-view="columns">as Columns</button>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="finder-view" data-view="coverflow">as Cover Flow</button>
+          <div class="dropdown-sep" role="separator"></div>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="finder-view-options">Show View Options…</button>
+        </div>
+      </div>
+
+      <div class="menu-item-wrap" data-menu="go">
+        <button type="button" class="menu-trigger" aria-haspopup="true" aria-expanded="false">Go</button>
+        <div class="menu-dropdown" role="menu">
+          <button type="button" class="dropdown-item" role="menuitem" data-action="navigate-path" data-path="/">Home (Hashibur Reza Kallol)</button>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="navigate-path" data-path="/About">About</button>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="navigate-path" data-path="/Films">Films</button>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="navigate-path" data-path="/Media-and-Leadership">Media &amp; Leadership</button>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="navigate-path" data-path="/Music-and-Poetry">Music &amp; Poetry</button>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="navigate-path" data-path="/Links">Links</button>
+          <div class="dropdown-sep" role="separator"></div>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="open-app" data-app="trash">Trash</button>
+        </div>
+      </div>
+
+      <div class="menu-item-wrap" data-menu="window">
+        <button type="button" class="menu-trigger" aria-haspopup="true" aria-expanded="false">Window</button>
+        <div class="menu-dropdown" role="menu">
+          <button type="button" class="dropdown-item" role="menuitem" data-action="minimize-active">Minimize</button>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="zoom-active">Zoom</button>
+          <div class="dropdown-sep" role="separator"></div>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="bring-all-front">Bring All to Front</button>
+        </div>
+      </div>
+
+      <div class="menu-item-wrap" data-menu="help">
+        <button type="button" class="menu-trigger" aria-haspopup="true" aria-expanded="false">Help</button>
+        <div class="menu-dropdown" role="menu">
+          <button type="button" class="dropdown-item" role="menuitem" data-action="open-help">Press Kit &amp; Biography</button>
+          <button type="button" class="dropdown-item" role="menuitem" data-action="about-mac">About This Mac</button>
+        </div>
+      </div>
+    </nav>
+
+    <div class="menu-bar-right">
+      <button type="button" id="now-playing-pill" class="now-playing-pill" hidden title="Focus Active Media in Preview">
+        <span aria-hidden="true">♫</span>
+        <span id="now-playing-title">Now Playing</span>
+      </button>
+      <span class="menu-status-pill" title="Mac OS X 10.5.8">10.5</span>
+      <time id="menu-clock" class="menu-clock" aria-live="polite"></time>
+      <div class="spotlight-wrap">
+        <label for="spotlight-input" class="sr-only">Spotlight Search</label>
+        <span class="spotlight-icon" aria-hidden="true">🔍</span>
+        <input
+          id="spotlight-input"
+          type="search"
+          class="spotlight-input"
+          placeholder="Spotlight"
+          autocomplete="off"
+          aria-label="Spotlight Search"
+        />
+        <div id="spotlight-results" class="spotlight-results" hidden role="listbox" aria-label="Spotlight Results"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Desktop Stage -->
+  <main class="desktop-stage" id="desktop-stage">
+    <!-- Desktop Icons (Top-Right Macintosh HD) -->
+    <aside class="desktop-icons" aria-label="Desktop Volumes">
+      <button type="button" class="desktop-icon" id="macintosh-hd-icon" aria-label="Open Macintosh HD">
+        <img src="./assets/icons/hd.svg" alt="" width="48" height="48" />
+        <span>Macintosh HD</span>
+      </button>
+    </aside>
+
+    <!-- Dynamic Window Container -->
+    <section class="window-layer" id="window-layer" aria-label="Application Windows"></section>
+
+    <!-- Mobile Bottom Switcher (visible on narrow viewports) -->
+    <nav class="mobile-app-tabs" id="mobile-app-tabs" aria-label="Mobile App Switcher">
+      <button type="button" class="mobile-tab is-active" data-mobile-app="finder">
+        <img src="./assets/icons/finder.svg" alt="" class="mobile-tab-icon" />
+        <span>Finder</span>
+      </button>
+      <button type="button" class="mobile-tab" data-mobile-app="preview">
+        <img src="./assets/icons/preview.svg" alt="" class="mobile-tab-icon" />
+        <span>Preview</span>
+      </button>
+      <button type="button" class="mobile-tab" data-mobile-app="safari">
+        <img src="./assets/icons/safari.svg" alt="" class="mobile-tab-icon" />
+        <span>Safari</span>
+      </button>
+      <button type="button" class="mobile-tab" data-mobile-app="mail">
+        <img src="./assets/icons/mail.svg" alt="" class="mobile-tab-icon" />
+        <span>Mail</span>
+      </button>
+      <button type="button" class="mobile-tab" data-mobile-app="terminal">
+        <img src="./assets/icons/terminal.svg" alt="" class="mobile-tab-icon" />
+        <span>Term</span>
+      </button>
+      <button type="button" class="mobile-tab" data-mobile-app="trash">
+        <img src="./assets/icons/trash.svg" alt="" class="mobile-tab-icon" />
+        <span>Trash</span>
+      </button>
+    </nav>
+  </main>
+
+  <!-- Reflective 3D Dock -->
+  <footer class="dock-container" role="contentinfo" aria-label="Application Dock">
+    <div class="dock-shelf" id="dock-shelf">
+      <div class="dock-apps" id="dock-apps" role="toolbar" aria-label="Dock Applications">
+        <button type="button" class="dock-item is-running" data-app="finder" aria-label="Finder">
+          <span class="dock-tooltip">Finder</span>
+          <img src="./assets/icons/finder.svg" alt="" class="dock-icon" />
+          <span class="dock-indicator" aria-hidden="true"></span>
+        </button>
+        <button type="button" class="dock-item" data-app="safari" aria-label="Safari">
+          <span class="dock-tooltip">Safari</span>
+          <img src="./assets/icons/safari.svg" alt="" class="dock-icon" />
+          <span class="dock-indicator" aria-hidden="true"></span>
+        </button>
+        <button type="button" class="dock-item" data-app="mail" aria-label="Mail">
+          <span class="dock-tooltip">Mail</span>
+          <img src="./assets/icons/mail.svg" alt="" class="dock-icon" />
+          <span class="dock-indicator" aria-hidden="true"></span>
+        </button>
+        <button type="button" class="dock-item" data-app="preview" aria-label="Preview">
+          <span class="dock-tooltip">Preview</span>
+          <img src="./assets/icons/preview.svg" alt="" class="dock-icon" />
+          <span class="dock-indicator" aria-hidden="true"></span>
+        </button>
+        <button type="button" class="dock-item" data-app="terminal" aria-label="Terminal">
+          <span class="dock-tooltip">Terminal</span>
+          <img src="./assets/icons/terminal.svg" alt="" class="dock-icon" />
+          <span class="dock-indicator" aria-hidden="true"></span>
+        </button>
+
+        <div class="dock-separator" role="separator" aria-orientation="vertical"></div>
+
+        <div class="dock-minimized-tray" id="dock-minimized-tray"></div>
+
+        <button type="button" class="dock-item" id="dock-trash-btn" data-app="trash" aria-label="Trash">
+          <span class="dock-tooltip">Trash</span>
+          <span class="dock-badge" id="dock-trash-badge" hidden>0</span>
+          <img src="./assets/icons/trash.svg" alt="" class="dock-icon" />
+          <span class="dock-indicator" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Boot Loading Intro Overlay -->
+  <div id="boot-intro" class="boot-intro" aria-label="Starting Mac OS X Leopard">
+    <div class="boot-intro-inner">
+      <img src="./assets/apple-logo.svg" alt="Apple Logo" class="boot-apple-logo" />
+      <div class="boot-progress-track" aria-hidden="true">
+        <div class="boot-progress-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- System Power & Login Overlays -->
+  <div id="power-overlay" class="power-overlay" hidden aria-live="polite"></div>
+
+  <!-- Transient Poof / Notification Toast -->
+  <div id="desktop-toast" class="desktop-toast" hidden role="status" aria-live="polite"></div>
+
+  <!-- Shared Leopard Context Menu -->
+  <div id="os-context-menu" class="os-context-menu" hidden role="menu" aria-label="Context Menu"></div>
+
+  <script type="module" src="./js/main.js"></script>
+  <script>
+    window.addEventListener("DOMContentLoaded", function () {
+      setTimeout(function () {
+        if (!window.__LEOPARD_BOOTED__ && location.protocol === "file:") {
+          var el = document.getElementById("power-overlay");
+          if (el) {
+            el.hidden = false;
+            el.className = "power-overlay is-login";
+            el.innerHTML = '<div class="power-card"><h2>Local Server Required</h2><p>Browsers block ES modules over <code>file://</code>. Run <code>npx serve .</code> or <code>python3 -m http.server 8080</code> in this folder and open <code>http://localhost:8080</code>.</p></div>';
+          }
+        }
+      }, 350);
+    });
+  </script>
+</body>
+</html>

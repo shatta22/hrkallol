@@ -1,0 +1,900 @@
+/* =========================================================
+   Application Styles: Finder, Preview, Safari, Mail, Editor
+   ========================================================= */
+
+/* ---------- Finder ---------- */
+.finder-sidebar {
+  width: 185px;
+  flex-shrink: 0;
+  background: linear-gradient(180deg, #dde4ec 0%, #d2dae4 100%);
+  border-right: 1px solid #b4bcc7;
+  padding: 10px 0;
+  overflow-y: auto;
+}
+
+.sidebar-group {
+  margin-bottom: 12px;
+}
+
+.sidebar-heading {
+  padding: 2px 12px 4px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #5a6575;
+  text-transform: uppercase;
+}
+
+.sidebar-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 12px 4px 16px;
+  border: none;
+  background: transparent;
+  text-align: left;
+  font-size: 12px;
+  color: #212730;
+}
+
+.sidebar-item:hover {
+  background: rgba(65, 118, 194, 0.12);
+}
+
+.sidebar-item.is-active {
+  background: linear-gradient(180deg, #629de8 0%, #3777ce 100%);
+  color: #ffffff;
+  font-weight: 600;
+  text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.25);
+}
+
+.sidebar-item img {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.finder-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background: #ffffff;
+}
+
+.finder-breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 14px;
+  background: #f5f7fa;
+  border-bottom: 1px solid #e1e5ec;
+  font-size: 11.5px;
+  color: #515a68;
+  overflow-x: auto;
+}
+
+.crumb-btn {
+  border: none;
+  background: transparent;
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: #2f5e9e;
+  font-weight: 600;
+}
+
+.crumb-btn:hover {
+  background: rgba(46, 119, 208, 0.12);
+}
+
+.finder-content {
+  flex: 1;
+  overflow: auto;
+  padding: 16px;
+}
+
+/* Icons View */
+.finder-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  gap: 14px 10px;
+}
+
+.finder-icon-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 6px;
+  padding: 10px 6px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: transparent;
+}
+
+.finder-icon-item:hover {
+  background: rgba(46, 119, 208, 0.08);
+}
+
+.finder-icon-item.is-selected {
+  background: rgba(46, 119, 208, 0.18);
+  border-color: rgba(46, 119, 208, 0.45);
+}
+
+.finder-icon-item img {
+  width: 52px;
+  height: 52px;
+}
+
+.finder-icon-label {
+  font-size: 12px;
+  font-weight: 500;
+  word-break: break-word;
+  line-height: 1.28;
+}
+
+/* List View */
+.finder-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.finder-table th {
+  text-align: left;
+  padding: 6px 10px;
+  background: linear-gradient(180deg, #f8f9fb, #e7ebf0);
+  border-bottom: 1px solid #c8cfd8;
+  font-weight: 600;
+  color: #3a414c;
+}
+
+.finder-table td {
+  padding: 7px 10px;
+  border-bottom: 1px solid #eef1f5;
+}
+
+.finder-table tr:nth-child(even) td {
+  background: #f8fafc;
+}
+
+.finder-table tr:hover td {
+  background: rgba(46, 119, 208, 0.1);
+  cursor: pointer;
+}
+
+.finder-list-name {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+}
+
+.finder-list-name img {
+  width: 18px;
+  height: 18px;
+}
+
+/* Columns View */
+.finder-columns {
+  display: flex;
+  height: 100%;
+  overflow-x: auto;
+  margin: -16px;
+}
+
+.finder-column {
+  min-width: 205px;
+  max-width: 230px;
+  border-right: 1px solid #d4dae3;
+  overflow-y: auto;
+  padding: 6px 0;
+}
+
+.finder-column-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 12px;
+  border: none;
+  background: transparent;
+  text-align: left;
+  font-size: 12px;
+}
+
+.finder-column-item:hover {
+  background: rgba(46, 119, 208, 0.1);
+}
+
+.finder-column-item.is-selected {
+  background: linear-gradient(180deg, #5d9ae8, #3272ca);
+  color: #ffffff;
+}
+
+.finder-column-item-left {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+
+.finder-column-item-left span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.finder-column-item-left img {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+/* Cover Flow */
+.coverflow-stage {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  height: 100%;
+}
+
+.coverflow-carousel {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+  padding: 20px 24px;
+  overflow-x: auto;
+  background: linear-gradient(180deg, #1b2029 0%, #0d1016 100%);
+  border-radius: 8px;
+  min-height: 180px;
+}
+
+.coverflow-card {
+  flex: 0 0 130px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.05));
+  color: #f3f6fa;
+  text-align: center;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.coverflow-card:hover {
+  transform: translateY(-4px) scale(1.04);
+  border-color: #7cc0ff;
+}
+
+.coverflow-card img {
+  width: 56px;
+  height: 56px;
+}
+
+.finder-search-input {
+  width: 170px;
+  height: 22px;
+  padding: 0 10px;
+  border-radius: 999px;
+  border: 1px solid #8a919c;
+  background: #ffffff;
+  font-size: 11.5px;
+  outline: none;
+}
+
+.finder-search-input:focus {
+  border-color: var(--aqua-blue);
+  box-shadow: 0 0 0 2px rgba(46, 119, 208, 0.28);
+}
+
+/* Archival Status Pill */
+.badge-archive {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 700;
+  background: #e6f0fc;
+  color: #1c5096;
+  border: 1px solid #accaf2;
+}
+
+/* ---------- Preview App & Media Player ---------- */
+.preview-layout {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+}
+
+.preview-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px 24px;
+  background: #f3f5f8;
+}
+
+.preview-sheet {
+  max-width: 740px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #cfd6e0;
+  border-radius: 6px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  padding: 22px 26px;
+}
+
+.preview-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #e4e9f0;
+  margin-bottom: 16px;
+}
+
+.preview-title-block {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.preview-title-block img {
+  width: 44px;
+  height: 44px;
+}
+
+.preview-title-block h2 {
+  margin: 0 0 3px;
+  font-size: 18px;
+}
+
+.preview-subtitle {
+  margin: 0;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.preview-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 10px;
+  margin-bottom: 18px;
+  padding: 12px;
+  background: #f7f9fc;
+  border: 1px solid #e2e8f0;
+  border-radius: 5px;
+}
+
+.preview-meta-item small {
+  display: block;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #667182;
+  font-weight: 700;
+}
+
+.preview-meta-item span {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #1c222b;
+}
+
+.preview-prose {
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: #242a34;
+}
+
+.preview-prose p {
+  margin: 0 0 12px;
+}
+
+.preview-prose ul {
+  margin: 0 0 12px;
+  padding-left: 20px;
+}
+
+.preview-media-image {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  border: 1px solid #d5dce6;
+}
+
+/* YouTube Embed & Playlist */
+.yt-player-card {
+  margin: 0 0 18px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #222933;
+  background: #10141b;
+  color: #f3f6fa;
+}
+
+.yt-player-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 12px;
+  background: linear-gradient(180deg, #2b323d, #1c2129);
+  border-bottom: 1px solid #353d4a;
+  font-size: 12px;
+}
+
+.yt-embed-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000000;
+}
+
+.yt-embed-wrap iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.yt-playlist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 10px 12px;
+  background: #171c24;
+  border-top: 1px solid #2d3440;
+}
+
+.yt-track-btn {
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid #485466;
+  background: #232a35;
+  color: #e6ecf5;
+  font-size: 11.5px;
+}
+
+.yt-track-btn.is-active {
+  background: linear-gradient(180deg, #5ba4f5, #256ec7);
+  border-color: #6fb2ff;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Lyrics & Poetry Stanza Panel */
+.stanza-panel {
+  margin: 16px 0;
+  padding: 14px 18px;
+  border-radius: 6px;
+  background: linear-gradient(180deg, #fafbfe, #f1f4f9);
+  border: 1px solid #d7dfeb;
+  border-left: 4px solid #3575c9;
+}
+
+.stanza-panel h3 {
+  margin: 0 0 10px;
+  font-size: 12.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #364152;
+}
+
+.stanza-block {
+  margin: 0 0 12px;
+  white-space: pre-line;
+  font-size: 14px;
+  line-height: 1.75;
+  color: #1c2430;
+}
+
+.stanza-block:last-child {
+  margin-bottom: 0;
+}
+
+/* Get Info Drawer */
+.get-info-drawer {
+  width: 240px;
+  flex-shrink: 0;
+  background: #eceff4;
+  border-left: 1px solid #c2c9d4;
+  padding: 14px;
+  overflow-y: auto;
+  font-size: 12px;
+}
+
+.get-info-drawer h3 {
+  margin: 0 0 10px;
+  font-size: 13px;
+  border-bottom: 1px solid #cfd6e0;
+  padding-bottom: 6px;
+}
+
+.get-info-row {
+  margin-bottom: 9px;
+}
+
+.get-info-row strong {
+  display: block;
+  font-size: 10.5px;
+  text-transform: uppercase;
+  color: #5b6575;
+}
+
+/* ---------- Safari App ---------- */
+.safari-address-bar {
+  flex: 1;
+  height: 22px;
+  padding: 0 10px;
+  border-radius: 4px;
+  border: 1px solid #8a919c;
+  background: #ffffff;
+  font-size: 11.5px;
+  color: #2c333d;
+}
+
+.safari-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  background: #f6f8fb;
+}
+
+.safari-hero {
+  background: linear-gradient(135deg, #1b2845 0%, #274060 100%);
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 20px 22px;
+  margin-bottom: 18px;
+}
+
+.safari-hero h2 {
+  margin: 0 0 6px;
+  font-size: 18px;
+}
+
+.safari-hero p {
+  margin: 0;
+  opacity: 0.88;
+  font-size: 12.5px;
+}
+
+.safari-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.safari-card {
+  background: #ffffff;
+  border: 1px solid #d5dce6;
+  border-radius: 6px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.safari-card h3 {
+  margin: 0 0 4px;
+  font-size: 14px;
+}
+
+.safari-card p {
+  margin: 0;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.safari-card-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+/* ---------- Mail Fallback Sheet & Toast ---------- */
+.mail-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px 24px;
+  background: #f8fafc;
+}
+
+.mail-card {
+  max-width: 520px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #d0d7e2;
+  border-radius: 6px;
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.mail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.aqua-primary-btn {
+  padding: 6px 16px;
+  border-radius: 999px;
+  border: 1px solid #1b56a3;
+  background: linear-gradient(180deg, #6db0f8 0%, #2d77d4 52%, #2365bd 100%);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 12.5px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+}
+
+.aqua-primary-btn:hover {
+  filter: brightness(1.06);
+}
+
+.mail-feedback {
+  padding: 10px 12px;
+  border-radius: 5px;
+  font-size: 12px;
+  background: #e3f6ea;
+  border: 1px solid #96d6ad;
+  color: #145a2f;
+}
+
+/* ---------- Portfolio Editor ---------- */
+.editor-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 18px 22px;
+  background: #f4f6f9;
+}
+
+.editor-form {
+  max-width: 660px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #cfd6e0;
+  border-radius: 6px;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.editor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+}
+
+.editor-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.editor-row label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #485261;
+}
+
+.editor-row input,
+.editor-row select,
+.editor-row textarea {
+  padding: 6px 9px;
+  border: 1px solid #b6c0ce;
+  border-radius: 4px;
+  background: #ffffff;
+  font-size: 12.5px;
+}
+
+/* ---------- Leopard Photo Frame ---------- */
+.leopard-photo-frame {
+  padding: 8px 8px 14px;
+  background: #ffffff;
+  border: 1px solid #cbd3de;
+  border-radius: 4px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.14);
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.leopard-photo-frame .preview-media-image {
+  margin-bottom: 6px;
+  border-radius: 2px;
+}
+
+.leopard-photo-caption {
+  font-size: 11.5px;
+  color: #545e6e;
+  font-style: italic;
+}
+
+/* ---------- Terminal App ---------- */
+.terminal-screen {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px 14px;
+  background: #101419;
+  color: #d9f7d6;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.5;
+  cursor: text;
+  user-select: text;
+}
+
+.terminal-line {
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin-bottom: 4px;
+}
+
+.terminal-line.is-cmd {
+  color: #8fd3ff;
+  font-weight: 600;
+}
+
+.terminal-line.is-err {
+  color: #ff8e88;
+}
+
+.terminal-prompt-line {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.terminal-prompt-label {
+  color: #7ee787;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.terminal-input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+}
+
+/* ---------- Wallpaper Switcher Grid ---------- */
+.wallpaper-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(115px, 1fr));
+  gap: 10px;
+}
+
+.wallpaper-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 6px;
+  border: 1px solid #cfd6e0;
+  border-radius: 6px;
+  background: #f8fafc;
+}
+
+.wallpaper-card:hover {
+  border-color: #2e77d0;
+  background: #eef5ff;
+}
+
+.wallpaper-swatch {
+  width: 100%;
+  height: 58px;
+  border-radius: 4px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+.wallpaper-name {
+  font-size: 11px;
+  font-weight: 600;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .finder-sidebar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 10px;
+    border-right: none;
+    border-bottom: 1px solid #b4bcc7;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .sidebar-group {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 0;
+  }
+
+  .sidebar-heading {
+    display: none;
+  }
+
+  .sidebar-item {
+    width: auto;
+    flex-shrink: 0;
+    padding: 5px 10px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.7);
+    border: 1px solid #b8c1ce;
+    font-size: 11.5px;
+    white-space: nowrap;
+  }
+
+  .sidebar-item.is-active {
+    border-color: #1f5cb0;
+  }
+
+  .finder-content {
+    padding: 12px 10px;
+  }
+
+  .finder-grid {
+    grid-template-columns: repeat(auto-fill, minmax(94px, 1fr));
+    gap: 10px 6px;
+  }
+
+  .finder-search-input {
+    width: 100%;
+    min-width: 140px;
+    height: 28px;
+  }
+
+  .preview-body {
+    padding: 10px;
+  }
+
+  .preview-sheet {
+    padding: 14px;
+  }
+
+  .preview-header {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .get-info-drawer {
+    display: none;
+  }
+
+  .safari-body,
+  .mail-body,
+  .editor-body {
+    padding: 12px;
+  }
+}

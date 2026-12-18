@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1200" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="bg" cx="52%" cy="58%" r="75%">
+      <stop offset="0%" stop-color="#2a1554"/>
+      <stop offset="35%" stop-color="#170b33"/>
+      <stop offset="70%" stop-color="#0b081f"/>
+      <stop offset="100%" stop-color="#04040e"/>
+    </radialGradient>
+    <radialGradient id="nebulaMagenta" cx="50%" cy="62%" r="48%">
+      <stop offset="0%" stop-color="#f055c8" stop-opacity="0.72"/>
+      <stop offset="32%" stop-color="#9e2bd6" stop-opacity="0.45"/>
+      <stop offset="70%" stop-color="#3c1570" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebulaBlue" cx="32%" cy="52%" r="45%">
+      <stop offset="0%" stop-color="#48b2ff" stop-opacity="0.45"/>
+      <stop offset="45%" stop-color="#2952c4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebulaViolet" cx="76%" cy="46%" r="40%">
+      <stop offset="0%" stop-color="#c44dff" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#5d1a99" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="74%" r="22%">
+      <stop offset="0%" stop-color="#fff0fc" stop-opacity="0.9"/>
+      <stop offset="28%" stop-color="#e985ff" stop-opacity="0.55"/>
+      <stop offset="65%" stop-color="#6b34d9" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="auroraRibbon1" x1="0%" y1="60%" x2="100%" y2="35%">
+      <stop offset="0%" stop-color="#39a7ff" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#5ac2ff" stop-opacity="0.34"/>
+      <stop offset="52%" stop-color="#f76ee3" stop-opacity="0.48"/>
+      <stop offset="76%" stop-color="#8b42ff" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#230b4d" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="auroraRibbon2" x1="0%" y1="30%" x2="100%" y2="75%">
+      <stop offset="0%" stop-color="#193b8a" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#8439e0" stop-opacity="0.35"/>
+      <stop offset="62%" stop-color="#ff78d8" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#1d0940" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="38"/>
+    </filter>
+    <filter id="starGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1920" height="1200" fill="url(#bg)"/>
+  <rect width="1920" height="1200" fill="url(#nebulaBlue)"/>
+  <rect width="1920" height="1200" fill="url(#nebulaMagenta)"/>
+  <rect width="1920" height="1200" fill="url(#nebulaViolet)"/>
+
+  <!-- Sweeping cosmic aurora ribbons -->
+  <path d="M-80,740 C260,520 560,820 960,640 C1340,460 1620,660 2020,420 L2020,760 C1600,920 1280,720 940,860 C580,1010 240,810 -80,960 Z"
+        fill="url(#auroraRibbon1)" filter="url(#softBlur)"/>
+  <path d="M-120,420 C340,340 620,640 1020,560 C1420,480 1680,320 2040,520 L2040,820 C1660,640 1320,780 960,720 C580,660 320,480 -120,640 Z"
+        fill="url(#auroraRibbon2)" filter="url(#softBlur)"/>
+
+  <!-- Bright central galactic core -->
+  <rect width="1920" height="1200" fill="url(#coreGlow)"/>
+
+  <!-- Subtle light rays -->
+  <g opacity="0.16" filter="url(#softBlur)">
+    <polygon points="960,890 120,310 340,180" fill="#a8d8ff"/>
+    <polygon points="960,890 1620,140 1850,290" fill="#ff96eb"/>
+    <polygon points="960,890 740,40 1120,40" fill="#c98bff"/>
+  </g>
+
+  <!-- Starfield -->
+  <g fill="#ffffff">
+    <circle cx="140" cy="180" r="1.4" opacity="0.8"/>
+    <circle cx="290" cy="95" r="1.1" opacity="0.6"/>
+    <circle cx="420" cy="240" r="1.8" opacity="0.9" filter="url(#starGlow)"/>
+    <circle cx="580" cy="130" r="1.0" opacity="0.5"/>
+    <circle cx="710" cy="290" r="1.5" opacity="0.85"/>
+    <circle cx="860" cy="110" r="1.2" opacity="0.7"/>
+    <circle cx="1040" cy="190" r="2.0" opacity="0.95" filter="url(#starGlow)"/>
+    <circle cx="1190" cy="80" r="1.3" opacity="0.65"/>
+    <circle cx="1360" cy="220" r="1.6" opacity="0.85"/>
+    <circle cx="1540" cy="145" r="1.1" opacity="0.6"/>
+    <circle cx="1710" cy="260" r="1.9" opacity="0.9" filter="url(#starGlow)"/>
+    <circle cx="1820" cy="115" r="1.2" opacity="0.7"/>
+    <circle cx="95" cy="480" r="1.3" opacity="0.75"/>
+    <circle cx="240" cy="610" r="1.7" opacity="0.85"/>
+    <circle cx="380" cy="410" r="1.0" opacity="0.55"/>
+    <circle cx="510" cy="540" r="1.4" opacity="0.8"/>
+    <circle cx="670" cy="450" r="2.1" opacity="0.95" filter="url(#starGlow)"/>
+    <circle cx="830" cy="390" r="1.2" opacity="0.6"/>
+    <circle cx="1120" cy="360" r="1.5" opacity="0.85"/>
+    <circle cx="1290" cy="470" r="1.1" opacity="0.65"/>
+    <circle cx="1450" cy="380" r="1.8" opacity="0.9" filter="url(#starGlow)"/>
+    <circle cx="1630" cy="510" r="1.3" opacity="0.75"/>
+    <circle cx="1790" cy="430" r="1.4" opacity="0.8"/>
+    <circle cx="160" cy="820" r="1.6" opacity="0.85"/>
+    <circle cx="330" cy="940" r="1.1" opacity="0.55"/>
+    <circle cx="490" cy="860" r="1.9" opacity="0.9" filter="url(#starGlow)"/>
+    <circle cx="640" cy="990" r="1.2" opacity="0.65"/>
+    <circle cx="1250" cy="930" r="1.7" opacity="0.85"/>
+    <circle cx="1420" cy="850" r="1.2" opacity="0.7"/>
+    <circle cx="1590" cy="970" r="2.0" opacity="0.95" filter="url(#starGlow)"/>
+    <circle cx="1760" cy="840" r="1.3" opacity="0.75"/>
+    <circle cx="1870" cy="960" r="1.1" opacity="0.6"/>
+    <circle cx="215" cy="310" r="0.9" opacity="0.5"/>
+    <circle cx="760" cy="175" r="0.9" opacity="0.5"/>
+    <circle cx="950" cy="270" r="1.0" opacity="0.6"/>
+    <circle cx="1170" cy="295" r="0.9" opacity="0.5"/>
+    <circle cx="1480" cy="640" r="1.2" opacity="0.7"/>
+    <circle cx="1690" cy="700" r="0.9" opacity="0.55"/>
+    <circle cx="445" cy="720" r="1.1" opacity="0.6"/>
+    <circle cx="890" cy="520" r="1.3" opacity="0.7"/>
+  </g>
+</svg>

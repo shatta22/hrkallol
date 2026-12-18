@@ -1,0 +1,248 @@
+/* =========================================================
+   Base Reset, Typography & Responsive Layout Rules
+   ========================================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+:root {
+  --font-system: "Lucida Grande", "Lucida Sans Unicode", "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;
+  --font-mono: "SF Mono", Menlo, Monaco, Consolas, monospace;
+  --menubar-height: 24px;
+  --dock-clearance: 88px;
+  --aqua-blue: #2e77d0;
+  --aqua-blue-dark: #1d57a6;
+  --text-primary: #1a1d22;
+  --text-secondary: #4e5663;
+  --border-chrome: #7c828b;
+  --mobile-breakpoint: 768px;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: var(--font-system);
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: var(--aqua-blue-dark);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.desktop-stage {
+  position: relative;
+  width: 100%;
+  height: calc(100vh - var(--menubar-height));
+  margin-top: var(--menubar-height);
+  overflow: hidden;
+}
+
+.window-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.window-layer > .leopard-window {
+  pointer-events: auto;
+}
+
+.mobile-app-tabs {
+  display: none;
+}
+
+/* =========================================================
+   Mobile Fallback (<= 768px): Clean Touch-First Leopard UI
+   ========================================================= */
+@media (max-width: 768px) {
+  :root {
+    --menubar-height: 32px;
+  }
+
+  html,
+  body {
+    overflow: hidden;
+  }
+
+  .menu-bar {
+    padding: 0 8px;
+  }
+
+  .menu-bar-left .menu-item-wrap:not([data-menu="apple"]):not([data-menu="app"]) {
+    display: none;
+  }
+
+  .menu-status-pill {
+    display: none;
+  }
+
+  .menu-clock {
+    display: none;
+  }
+
+  .now-playing-pill {
+    max-width: 105px;
+    font-size: 10.5px;
+  }
+
+  .spotlight-input {
+    width: 112px;
+    height: 22px;
+    font-size: 12px;
+  }
+
+  .spotlight-input:focus {
+    width: 150px;
+  }
+
+  .spotlight-results {
+    width: calc(100vw - 16px);
+    right: -2px;
+  }
+
+  .desktop-icons {
+    display: none;
+  }
+
+  .mobile-app-tabs {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    gap: 4px;
+    padding: 6px 6px calc(6px + env(safe-area-inset-bottom, 0px));
+    background: linear-gradient(180deg, rgba(244, 247, 251, 0.96), rgba(206, 214, 224, 0.98));
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-top: 1px solid #8c939e;
+    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.22);
+    z-index: 60;
+  }
+
+  .mobile-tab {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    padding: 5px 2px;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    background: transparent;
+    font-size: 10.5px;
+    font-weight: 600;
+    color: #2c333d;
+  }
+
+  .mobile-tab-icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .mobile-tab.is-active {
+    background: linear-gradient(180deg, #5ba4f5, #256ec7);
+    border-color: #1c539c;
+    color: #ffffff;
+    box-shadow: 0 2px 6px rgba(37, 110, 199, 0.35);
+    text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.3);
+  }
+
+  .window-layer {
+    position: relative;
+    height: calc(100% - 58px);
+    padding: 6px;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    pointer-events: auto;
+  }
+
+  .leopard-window {
+    position: static !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: calc(100% - 2px);
+    max-width: 100% !important;
+    min-width: 0 !important;
+    margin-bottom: 8px;
+    display: none;
+    border-radius: 10px;
+  }
+
+  .leopard-window.is-mobile-active {
+    display: flex;
+  }
+
+  .traffic-lights {
+    display: none;
+  }
+
+  .window-title-row {
+    cursor: default;
+    height: 30px;
+  }
+
+  .window-toolbar {
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 6px 8px;
+  }
+
+  .aqua-btn {
+    height: 28px;
+    padding: 0 9px;
+    font-size: 12px;
+  }
+
+  .window-body {
+    flex-direction: column;
+  }
+
+  .window-resize-handle {
+    display: none !important;
+  }
+
+  .dock-container {
+    display: none !important;
+  }
+}

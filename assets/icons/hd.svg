@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="alu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2f4f7"/>
+      <stop offset="55%" stop-color="#c3c9d1"/>
+      <stop offset="100%" stop-color="#8b929b"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6b727a"/>
+      <stop offset="50%" stop-color="#a5acb5"/>
+      <stop offset="100%" stop-color="#636a73"/>
+    </linearGradient>
+  </defs>
+  <polygon points="14,14 50,14 56,42 8,42" fill="url(#alu)" stroke="#5b626b" stroke-width="1.5" stroke-linejoin="round"/>
+  <rect x="8" y="42" width="48" height="12" rx="3" fill="url(#front)" stroke="#4c5259" stroke-width="1.5"/>
+  <rect x="13" y="46.5" width="22" height="3" rx="1.5" fill="#3a4047"/>
+  <circle cx="48" cy="48" r="2.2" fill="#67e362"/>
+  <ellipse cx="32" cy="27" rx="14" ry="5" fill="#ffffff" opacity="0.35"/>
+</svg>

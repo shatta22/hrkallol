@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dfe6ee"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d2f0ff" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#60b6f2" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="8" width="38" height="46" rx="4" fill="url(#paper)" stroke="#687687" stroke-width="1.8"/>
+  <rect x="15" y="14" width="28" height="19" rx="2" fill="#3a6ca8"/>
+  <path d="M16 33 L24 22 L30 28 L36 20 L42 33 Z" fill="#8dc4f0"/>
+  <circle cx="21" cy="19" r="2.5" fill="#ffe17d"/>
+  <rect x="15" y="38" width="22" height="3" rx="1.5" fill="#8b99a8"/>
+  <rect x="15" y="44" width="16" height="3" rx="1.5" fill="#aebac7"/>
+  <!-- Magnifier -->
+  <line x1="43" y1="43" x2="55" y2="55" stroke="#3c444f" stroke-width="5.5" stroke-linecap="round"/>
+  <circle cx="37" cy="37" r="11" fill="url(#glass)" stroke="#55616e" stroke-width="3"/>
+  <ellipse cx="33" cy="33" rx="5" ry="2.5" fill="#ffffff" opacity="0.65" transform="rotate(-35 33 33)"/>
+</svg>
