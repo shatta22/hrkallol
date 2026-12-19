@@ -167,6 +167,7 @@ export const DEFAULT_VFS_ROOT = {
           highlights: [
             "Cast: Shakib Khan, Paoli Dam",
             "Release Year: 2017",
+            "Music: Bappa Mazumder (feat. James, Momtaz Begum, Samina Chowdhury, Kona)",
             "Recognition: Bachsas Award — Best Director"
           ]
         },
@@ -181,13 +182,14 @@ export const DEFAULT_VFS_ROOT = {
           role: "Director",
           status: "Feature Project",
           modified: "Dec 19, 2026",
-          summary: "Announced feature film project directed by Hashibur Reza Kallol.",
+          summary: "Feature film project directed by Hashibur Reza Kallol, starring Shanto Khan and Idhika Paul.",
           paragraphs: [
-            "Kobi is an announced feature film project directed by Hashibur Reza Kallol.",
+            "Kobi is a feature film directed by Hashibur Reza Kallol, starring Shanto Khan and Idhika Paul.",
             "The project continues his focus on character-driven Bengali cinema."
           ],
           highlights: [
             "Format: Feature Film",
+            "Cast: Shanto Khan, Idhika Paul",
             "Role: Director"
           ]
         }
@@ -317,6 +319,9 @@ export const DEFAULT_VFS_ROOT = {
           year: "Archival Track",
           role: "Lyricist & Collaborator",
           status: "Soundtrack Archive",
+          imageUrl: "./assets/photos/jiboner-gan-gai-still.jpg",
+          youtubeId: "9tAKwpuZzlM",
+          youtubeUrl: "https://youtu.be/9tAKwpuZzlM?si=Dg3GED0jx3bOWDaI",
           modified: "Dec 19, 2026",
           summary: "Collaboration featuring Belal Khan & Samina Chowdhury.",
           paragraphs: [
@@ -324,7 +329,8 @@ export const DEFAULT_VFS_ROOT = {
           ],
           highlights: [
             "Artists: Belal Khan & Samina Chowdhury",
-            "Category: Music Archive"
+            "Category: Music Archive",
+            "Direct YouTube Playback Enabled"
           ]
         },
         {
@@ -618,11 +624,18 @@ export const SAFARI_BOOKMARKS = [
     vfsPath: "/Films/Andho-Nirangam.md"
   },
   {
-    title: "Ami Toke Chai — Swatta Soundtrack",
+    title: "Ami Toke Chute Chai — Swatta Soundtrack",
     category: "Music & Lyrics",
-    description: "Music by Bappa Mazumder; playable directly in Preview & Music Archive.",
+    description: "Music by Bappa Mazumder (Samina Chowdhury & Bappa Mazumder); playable directly in Preview.",
     url: "https://youtu.be/eBgK7dYcjVo?si=lny8hKbGcKEpmeiC",
     vfsPath: "/Music-and-Poetry/Ami-Toke-Chai.txt"
+  },
+  {
+    title: "Jiboner Gan Gai — Belal Khan & Samina Chowdhury",
+    category: "Music Archive",
+    description: "Playable directly in Preview & Music Archive.",
+    url: "https://youtu.be/9tAKwpuZzlM?si=Dg3GED0jx3bOWDaI",
+    vfsPath: "/Music-and-Poetry/Jiboner-Gan-Gai.txt"
   },
   {
     title: "Facebook Page — Swatta The Film",
