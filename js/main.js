@@ -11,6 +11,7 @@ import { PortfolioEditorApp } from "./apps/editor.js";
 import { TerminalApp } from "./apps/terminal.js";
 import { PreferencesApp, applySavedWallpaper } from "./apps/preferences.js";
 import { GetInfoApp } from "./apps/get-info.js";
+import { MobileIOS4Controller } from "./mobile-ios4.js";
 
 const APP_DISPLAY_NAMES = {
   finder: "Finder",
@@ -76,14 +77,19 @@ function boot() {
   setInterval(() => updateMenuClock(clockEl), 15000);
 
   let dock = null;
+  let mobileIOS4 = null;
 
   const wm = new WindowManager({
     layerEl: windowLayerEl,
-    onFocusApp: (appId) => {
+    onFocusApp: (appId, rec) => {
       activeAppLabelEl.textContent = APP_DISPLAY_NAMES[appId] || "Finder";
       document.querySelectorAll(".mobile-tab").forEach((tab) => {
         tab.classList.toggle("is-active", tab.dataset.mobileApp === appId);
       });
+      if (mobileIOS4?.isMobile() && rec) {
+        const navTitle = document.getElementById("ios4-nav-title");
+        if (navTitle) navTitle.textContent = rec.title || APP_DISPLAY_NAMES[appId] || "Portfolio";
+      }
     },
     onMinimizeChange: (minimizedList) => {
       if (dock) dock.renderMinimizedWindows(minimizedList);
@@ -214,7 +220,20 @@ function boot() {
       trashCtrl.open();
       dock.setRunning("trash", true);
     }
+
+    if (mobileIOS4?.isMobile()) {
+      mobileIOS4.showApp(APP_DISPLAY_NAMES[appId] || "Portfolio");
+    }
   }
+
+  mobileIOS4 = new MobileIOS4Controller({
+    onLaunchApp: (appId) => launchApp(appId),
+    onOpenFile: (node) => launchApp("preview", node),
+    onOpenFolder: (path) => launchApp("finder", path),
+    onOpenPreferences: () => preferencesApp.open(),
+    onOpenEditor: () => editorApp.open(),
+    onSleep: () => powerCtrl.sleep()
+  });
 
   dock = new DockController({
     dockEl: dockAppsEl,
@@ -490,6 +509,9 @@ function boot() {
     launchApp("finder", deepNode.path);
   } else {
     launchApp("finder", "/");
+    if (mobileIOS4?.isMobile()) {
+      mobileIOS4.showHome();
+    }
   }
 }
 
