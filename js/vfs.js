@@ -182,14 +182,14 @@ export const DEFAULT_VFS_ROOT = {
           role: "Director",
           status: "Feature Project",
           modified: "Dec 19, 2026",
-          summary: "Feature film project directed by Hashibur Reza Kallol, starring Shanto Khan and Idhika Paul.",
+          summary: "Feature film project directed by Hashibur Reza Kallol, starring Sariful Razz and Idhika Paul.",
           paragraphs: [
-            "Kobi is a feature film directed by Hashibur Reza Kallol, starring Shanto Khan and Idhika Paul.",
+            "Kobi is a feature film directed by Hashibur Reza Kallol, starring Sariful Razz and Idhika Paul.",
             "The project continues his focus on character-driven Bengali cinema."
           ],
           highlights: [
             "Format: Feature Film",
-            "Cast: Shanto Khan, Idhika Paul",
+            "Cast: Sariful Razz, Idhika Paul",
             "Role: Director"
           ]
         }
