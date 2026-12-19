@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 960" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="ios4bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#87a2b5"/>
+      <stop offset="35%" stop-color="#9db1be"/>
+      <stop offset="70%" stop-color="#7c8b96"/>
+      <stop offset="100%" stop-color="#535d66"/>
+    </linearGradient>
+    <radialGradient id="dropGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#cde0ec" stop-opacity="0.28"/>
+      <stop offset="85%" stop-color="#2b3a47" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#1c262e" stop-opacity="0.65"/>
+    </radialGradient>
+    <filter id="dropShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#0f171e" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect width="640" height="960" fill="url(#ios4bg)"/>
+  <g filter="url(#dropShadow)">
+    <circle cx="95" cy="110" r="14" fill="url(#dropGrad)"/>
+    <ellipse cx="220" cy="85" rx="18" ry="15" fill="url(#dropGrad)"/>
+    <circle cx="370" cy="130" r="11" fill="url(#dropGrad)"/>
+    <ellipse cx="515" cy="95" rx="22" ry="19" fill="url(#dropGrad)"/>
+    <circle cx="155" cy="230" r="20" fill="url(#dropGrad)"/>
+    <circle cx="290" cy="210" r="10" fill="url(#dropGrad)"/>
+    <ellipse cx="445" cy="245" rx="15" ry="18" fill="url(#dropGrad)"/>
+    <circle cx="575" cy="205" r="13" fill="url(#dropGrad)"/>
+    <circle cx="65" cy="340" r="17" fill="url(#dropGrad)"/>
+    <ellipse cx="210" cy="370" rx="24" ry="20" fill="url(#dropGrad)"/>
+    <circle cx="345" cy="330" r="12" fill="url(#dropGrad)"/>
+    <circle cx="490" cy="380" r="16" fill="url(#dropGrad)"/>
+    <ellipse cx="120" cy="495" rx="14" ry="17" fill="url(#dropGrad)"/>
+    <circle cx="265" cy="510" r="19" fill="url(#dropGrad)"/>
+    <circle cx="410" cy="480" r="11" fill="url(#dropGrad)"/>
+    <ellipse cx="555" cy="525" rx="21" ry="17" fill="url(#dropGrad)"/>
+    <circle cx="80" cy="645" r="13" fill="url(#dropGrad)"/>
+    <ellipse cx="235" cy="670" rx="16" ry="20" fill="url(#dropGrad)"/>
+    <circle cx="385" cy="635" r="22" fill="url(#dropGrad)"/>
+    <circle cx="520" cy="675" r="12" fill="url(#dropGrad)"/>
+    <circle cx="160" cy="785" r="18" fill="url(#dropGrad)"/>
+    <ellipse cx="325" cy="770" rx="14" ry="16" fill="url(#dropGrad)"/>
+    <circle cx="475" cy="805" r="19" fill="url(#dropGrad)"/>
+    <circle cx="590" cy="755" r="10" fill="url(#dropGrad)"/>
+    <!-- Smaller mist droplets -->
+    <circle cx="140" cy="155" r="5" fill="url(#dropGrad)"/>
+    <circle cx="315" cy="155" r="6" fill="url(#dropGrad)"/>
+    <circle cx="465" cy="165" r="4.5" fill="url(#dropGrad)"/>
+    <circle cx="105" cy="285" r="6" fill="url(#dropGrad)"/>
+    <circle cx="395" cy="295" r="5" fill="url(#dropGrad)"/>
+    <circle cx="545" cy="315" r="6.5" fill="url(#dropGrad)"/>
+    <circle cx="175" cy="435" r="5.5" fill="url(#dropGrad)"/>
+    <circle cx="335" cy="425" r="7" fill="url(#dropGrad)"/>
+    <circle cx="460" cy="565" r="5" fill="url(#dropGrad)"/>
+    <circle cx="295" cy="595" r="6" fill="url(#dropGrad)"/>
+    <circle cx="120" cy="725" r="5.5" fill="url(#dropGrad)"/>
+    <circle cx="425" cy="715" r="6.5" fill="url(#dropGrad)"/>
+  </g>
+</svg>

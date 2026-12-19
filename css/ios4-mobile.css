@@ -1,6 +1,6 @@
 /* =========================================================
    iOS 4 (iPhone OS 4) Mobile UI (<= 768px)
-   Skeuomorphic SpringBoard, Status Bar, 3D Dock & App Nav
+   Water Droplets Wallpaper, Glossy Tiles, Page Dots & 3D Dock
    ========================================================= */
 
 .ios4-status-bar,
@@ -14,7 +14,6 @@
     --menubar-height: 22px;
   }
 
-  /* Hide desktop Leopard chrome on mobile */
   .menu-bar,
   .desktop-icons,
   .dock-container,
@@ -29,9 +28,7 @@
     padding-top: 22px;
     display: flex;
     flex-direction: column;
-    background:
-      radial-gradient(circle at 50% 25%, rgba(90, 152, 212, 0.35), transparent 60%),
-      linear-gradient(180deg, #1e334d 0%, #101d2e 55%, #09101b 100%);
+    background: url("../assets/ios4-wallpaper.svg") center center / cover no-repeat;
   }
 
   /* ---------- iOS 4 Top Status Bar ---------- */
@@ -45,14 +42,13 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 0 8px;
-    background: linear-gradient(180deg, rgba(35, 38, 44, 0.94), rgba(14, 16, 20, 0.96));
-    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    padding: 0 7px;
+    background: linear-gradient(180deg, rgba(44, 48, 55, 0.92), rgba(14, 16, 20, 0.95));
+    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
     color: #ffffff;
     font-size: 11px;
     font-weight: 700;
-    letter-spacing: 0.01em;
-    text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.7);
+    text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.8);
   }
 
   .ios4-status-left,
@@ -60,31 +56,18 @@
     display: flex;
     align-items: center;
     gap: 5px;
-    min-width: 78px;
+    min-width: 82px;
   }
 
   .ios4-status-right {
     justify-content: flex-end;
+    font-size: 10.5px;
   }
 
-  .ios4-signal {
-    display: inline-flex;
-    align-items: flex-end;
-    gap: 1.5px;
-    height: 10px;
+  .ios4-wifi {
+    font-size: 11px;
+    opacity: 0.95;
   }
-
-  .ios4-signal i {
-    display: block;
-    width: 2.5px;
-    background: #ffffff;
-    border-radius: 0.5px;
-  }
-
-  .ios4-signal i:nth-child(1) { height: 3px; }
-  .ios4-signal i:nth-child(2) { height: 5px; }
-  .ios4-signal i:nth-child(3) { height: 7px; }
-  .ios4-signal i:nth-child(4) { height: 9px; }
 
   .ios4-battery {
     display: inline-flex;
@@ -93,25 +76,25 @@
   }
 
   .ios4-battery-body {
-    width: 18px;
+    width: 19px;
     height: 9px;
-    border: 1px solid rgba(255, 255, 255, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.88);
     border-radius: 2px;
     padding: 1px;
     display: flex;
   }
 
   .ios4-battery-fill {
-    width: 85%;
+    width: 92%;
     height: 100%;
-    background: linear-gradient(180deg, #98f582, #4ec936);
+    background: linear-gradient(180deg, #b6f59e, #54c93a);
     border-radius: 1px;
   }
 
   .ios4-battery-tip {
     width: 2px;
     height: 4px;
-    background: rgba(255, 255, 255, 0.85);
+    background: rgba(255, 255, 255, 0.88);
     border-radius: 0 1px 1px 0;
   }
 
@@ -132,12 +115,12 @@
   .ios4-spotlight-bar {
     display: flex;
     align-items: center;
-    gap: 8px;
-    padding: 6px 12px;
+    gap: 7px;
+    padding: 5px 12px;
     border-radius: 999px;
-    background: rgba(255, 255, 255, 0.9);
-    border: 1px solid rgba(0, 0, 0, 0.35);
-    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.28);
+    background: rgba(255, 255, 255, 0.88);
+    border: 1px solid rgba(40, 48, 58, 0.45);
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.3), 0 1px 0 rgba(255, 255, 255, 0.45);
     margin-bottom: 12px;
   }
 
@@ -146,24 +129,24 @@
     border: none;
     outline: none;
     background: transparent;
-    font-size: 13px;
+    font-size: 12.5px;
     color: #1a1d22;
   }
 
   .ios4-app-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 16px 10px;
+    gap: 14px 8px;
     align-content: start;
     overflow-y: auto;
-    padding: 4px 2px 14px;
+    padding: 2px 2px 10px;
   }
 
   .ios4-app-icon {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 5px;
+    gap: 4px;
     padding: 0;
     border: none;
     background: transparent;
@@ -175,46 +158,75 @@
     width: 58px;
     height: 58px;
     border-radius: 13px;
-    padding: 9px;
-    background: linear-gradient(180deg, #ffffff 0%, #dbe3ee 100%);
+    padding: 8px;
+    background: linear-gradient(180deg, #f8fafc 0%, #c8d2de 100%);
+    border: 1px solid rgba(0, 0, 0, 0.25);
     box-shadow:
-      0 4px 10px rgba(0, 0, 0, 0.55),
-      inset 0 1px 0 rgba(255, 255, 255, 0.95);
+      0 3px 7px rgba(0, 0, 0, 0.52),
+      inset 0 1px 0 rgba(255, 255, 255, 0.85);
     overflow: hidden;
     display: flex;
     align-items: center;
     justify-content: center;
-    transition: transform 0.12s ease;
+    transition: transform 0.1s ease;
+  }
+
+  .ios4-icon-tile.is-fullbleed {
+    padding: 0;
   }
 
   .ios4-app-icon:active .ios4-icon-tile {
     transform: scale(0.92);
-    filter: brightness(0.85);
+    filter: brightness(0.82);
   }
 
   /* Classic iOS 4 curved glass gloss */
   .ios4-icon-tile::after {
     content: "";
     position: absolute;
-    top: -18%;
-    left: -15%;
-    right: -15%;
-    height: 62%;
+    top: -22%;
+    left: -18%;
+    right: -18%;
+    height: 66%;
     border-radius: 50%;
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0.58) 0%, rgba(255, 255, 255, 0.1) 100%);
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.08) 100%);
     pointer-events: none;
+    z-index: 2;
   }
 
-  .ios4-icon-tile.is-dark {
-    background: linear-gradient(180deg, #3b424d 0%, #191d24 100%);
+  .ios4-icon-tile.is-green {
+    background: linear-gradient(180deg, #8df553 0%, #37b818 55%, #1d8a09 100%);
   }
 
   .ios4-icon-tile.is-blue {
-    background: linear-gradient(180deg, #6ec3ff 0%, #206fd1 100%);
+    background: linear-gradient(180deg, #74cbff 0%, #247be0 58%, #1655ad 100%);
   }
 
   .ios4-icon-tile.is-purple {
-    background: linear-gradient(180deg, #d07dff 0%, #6d26b8 100%);
+    background: linear-gradient(180deg, #e07cff 0%, #9b2fd9 55%, #6d18a8 100%);
+  }
+
+  .ios4-icon-tile.is-orange {
+    background: linear-gradient(180deg, #ffc34d 0%, #f07b0a 58%, #c95800 100%);
+  }
+
+  .ios4-icon-tile.is-retro-tv {
+    background: linear-gradient(180deg, #a67c52 0%, #634427 100%);
+    border-color: #3d2814;
+  }
+
+  .ios4-icon-tile.is-notes {
+    background: repeating-linear-gradient(180deg, #fff8b8 0px, #fff8b8 11px, #d9c87a 12px);
+    border-top: 14px solid #5c3a21;
+    padding: 6px;
+  }
+
+  .ios4-icon-tile.is-silver {
+    background: linear-gradient(180deg, #e4e8ed 0%, #9ba4b0 55%, #6b737d 100%);
+  }
+
+  .ios4-icon-tile.is-dark {
+    background: linear-gradient(180deg, #3c434f 0%, #1c2026 100%);
   }
 
   .ios4-icon-tile img {
@@ -225,28 +237,72 @@
     z-index: 1;
   }
 
+  .ios4-icon-tile.is-fullbleed img {
+    object-fit: cover;
+  }
+
   .ios4-app-label {
     font-size: 11px;
     font-weight: 600;
     color: #ffffff;
-    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.92);
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
     max-width: 72px;
   }
 
-  /* iOS 4 Reflective Metallic Dock */
+  /* Page Dots */
+  .ios4-page-dots {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 4px 0 8px;
+    color: rgba(255, 255, 255, 0.92);
+    font-size: 10px;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.7);
+  }
+
+  .ios4-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.42);
+  }
+
+  .ios4-dot.is-active {
+    background: #ffffff;
+  }
+
+  /* iOS 4 3D Perspective Glass Dock */
   .ios4-dock {
     position: relative;
     margin: 0 -14px;
     padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
-    background: linear-gradient(180deg, rgba(215, 224, 236, 0.52) 0%, rgba(130, 144, 165, 0.65) 48%, rgba(72, 84, 102, 0.78) 100%);
-    border-top: 1px solid rgba(255, 255, 255, 0.62);
-    box-shadow: 0 -4px 18px rgba(0, 0, 0, 0.45);
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 10px;
+  }
+
+  .ios4-dock::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 54px;
+    background: linear-gradient(180deg, rgba(226, 234, 244, 0.52) 0%, rgba(142, 154, 170, 0.65) 45%, rgba(84, 94, 108, 0.8) 100%);
+    border-top: 1px solid rgba(255, 255, 255, 0.72);
+    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.35);
+    transform: perspective(260px) rotateX(24deg);
+    transform-origin: bottom center;
+    z-index: 0;
+  }
+
+  .ios4-dock .ios4-app-icon {
+    position: relative;
+    z-index: 1;
   }
 
   /* ---------- Full-Screen iOS 4 Active App View ---------- */
@@ -313,11 +369,7 @@
     height: 100% !important;
   }
 
-  /* Hide desktop titlebar on mobile since iOS 4 navbar handles title & back */
-  .window-title-row {
-    display: none !important;
-  }
-
+  .window-title-row,
   .window-statusbar {
     display: none !important;
   }

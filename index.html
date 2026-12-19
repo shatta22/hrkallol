@@ -148,11 +148,12 @@
     <!-- iOS 4 Status Bar (mobile <= 768px) -->
     <div class="ios4-status-bar" aria-label="iOS Status Bar">
       <div class="ios4-status-left">
-        <span class="ios4-signal" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
         <span>Kallol</span>
+        <span class="ios4-wifi" aria-hidden="true">📶</span>
       </div>
       <time id="ios4-clock" aria-live="polite">12:00 PM</time>
       <div class="ios4-status-right">
+        <span>97%</span>
         <span class="ios4-battery" aria-hidden="true">
           <span class="ios4-battery-body"><span class="ios4-battery-fill"></span></span>
           <span class="ios4-battery-tip"></span>
@@ -171,66 +172,74 @@
 
         <div class="ios4-app-grid">
           <button type="button" class="ios4-app-icon" data-ios4-launch="preview" data-ios4-path="/About/Bio.txt">
-            <span class="ios4-icon-tile"><img src="./assets/photos/kallol-portrait.jpg" alt="" style="border-radius:6px;object-fit:cover;" /></span>
+            <span class="ios4-icon-tile is-fullbleed"><img src="./assets/photos/kallol-portrait.jpg" alt="" /></span>
             <span class="ios4-app-label">Bio</span>
-          </button>
-          <button type="button" class="ios4-app-icon" data-ios4-launch="finder" data-ios4-path="/Films">
-            <span class="ios4-icon-tile is-dark"><img src="./assets/icons/film.svg" alt="" /></span>
-            <span class="ios4-app-label">Films</span>
-          </button>
-          <button type="button" class="ios4-app-icon" data-ios4-launch="preview" data-ios4-path="/Music-and-Poetry/Ami-Toke-Chai.txt">
-            <span class="ios4-icon-tile is-purple"><img src="./assets/icons/music.svg" alt="" /></span>
-            <span class="ios4-app-label">Music</span>
           </button>
           <button type="button" class="ios4-app-icon" data-ios4-launch="finder" data-ios4-path="/Photos">
             <span class="ios4-icon-tile"><img src="./assets/icons/preview.svg" alt="" /></span>
             <span class="ios4-app-label">Photos</span>
           </button>
+          <button type="button" class="ios4-app-icon" data-ios4-launch="finder" data-ios4-path="/Films">
+            <span class="ios4-icon-tile is-retro-tv"><img src="./assets/icons/film.svg" alt="" /></span>
+            <span class="ios4-app-label">Films</span>
+          </button>
+          <button type="button" class="ios4-app-icon" data-ios4-launch="preview" data-ios4-path="/Music-and-Poetry/Ami-Toke-Chai.txt">
+            <span class="ios4-icon-tile is-purple"><img src="./assets/icons/music.svg" alt="" /></span>
+            <span class="ios4-app-label">iTunes</span>
+          </button>
+          <button type="button" class="ios4-app-icon" data-ios4-launch="preview" data-ios4-path="/About/Attoprotikriti.txt">
+            <span class="ios4-icon-tile is-notes"><img src="./assets/icons/document.svg" alt="" /></span>
+            <span class="ios4-app-label">Notes</span>
+          </button>
           <button type="button" class="ios4-app-icon" data-ios4-launch="finder" data-ios4-path="/Media-and-Leadership">
             <span class="ios4-icon-tile is-blue"><img src="./assets/icons/folder.svg" alt="" /></span>
             <span class="ios4-app-label">Media</span>
           </button>
-          <button type="button" class="ios4-app-icon" data-ios4-launch="preview" data-ios4-path="/About/Attoprotikriti.txt">
-            <span class="ios4-icon-tile"><img src="./assets/icons/document.svg" alt="" /></span>
-            <span class="ios4-app-label">আত্মপ্রতিকৃতি</span>
-          </button>
           <button type="button" class="ios4-app-icon" data-ios4-launch="terminal">
             <span class="ios4-icon-tile is-dark"><img src="./assets/icons/terminal.svg" alt="" /></span>
-            <span class="ios4-app-label">Terminal</span>
+            <span class="ios4-app-label">Utilities</span>
           </button>
           <button type="button" class="ios4-app-icon" data-ios4-launch="preferences">
-            <span class="ios4-icon-tile is-dark"><img src="./assets/icons/hd.svg" alt="" /></span>
+            <span class="ios4-icon-tile is-silver"><img src="./assets/icons/hd.svg" alt="" /></span>
             <span class="ios4-app-label">Settings</span>
           </button>
           <button type="button" class="ios4-app-icon" data-ios4-launch="editor">
-            <span class="ios4-icon-tile"><img src="./assets/icons/document.svg" alt="" /></span>
+            <span class="ios4-icon-tile is-orange"><img src="./assets/icons/document.svg" alt="" /></span>
             <span class="ios4-app-label">Editor</span>
           </button>
           <button type="button" class="ios4-app-icon" data-ios4-launch="trash">
-            <span class="ios4-icon-tile"><img src="./assets/icons/trash.svg" alt="" /></span>
+            <span class="ios4-icon-tile is-silver"><img src="./assets/icons/trash.svg" alt="" /></span>
             <span class="ios4-app-label">Trash</span>
           </button>
         </div>
       </div>
 
-      <nav class="ios4-dock" aria-label="iOS 4 Dock">
-        <button type="button" class="ios4-app-icon" data-ios4-launch="finder" data-ios4-path="/">
-          <span class="ios4-icon-tile is-blue"><img src="./assets/icons/finder.svg" alt="" /></span>
-          <span class="ios4-app-label">Finder</span>
-        </button>
-        <button type="button" class="ios4-app-icon" data-ios4-launch="safari">
-          <span class="ios4-icon-tile is-blue"><img src="./assets/icons/safari.svg" alt="" /></span>
-          <span class="ios4-app-label">Safari</span>
-        </button>
-        <button type="button" class="ios4-app-icon" data-ios4-launch="mail">
-          <span class="ios4-icon-tile is-blue"><img src="./assets/icons/mail.svg" alt="" /></span>
-          <span class="ios4-app-label">Mail</span>
-        </button>
-        <button type="button" class="ios4-app-icon" data-ios4-launch="preview" data-ios4-path="/Links/Socials.txt">
-          <span class="ios4-icon-tile"><img src="./assets/icons/link.svg" alt="" /></span>
-          <span class="ios4-app-label">Links</span>
-        </button>
-      </nav>
+      <div>
+        <div class="ios4-page-dots" aria-hidden="true">
+          <span>🔍</span>
+          <span class="ios4-dot is-active"></span>
+          <span class="ios4-dot"></span>
+        </div>
+
+        <nav class="ios4-dock" aria-label="iOS 4 Dock">
+          <button type="button" class="ios4-app-icon" data-ios4-launch="finder" data-ios4-path="/">
+            <span class="ios4-icon-tile is-green"><img src="./assets/icons/finder.svg" alt="" /></span>
+            <span class="ios4-app-label">Finder</span>
+          </button>
+          <button type="button" class="ios4-app-icon" data-ios4-launch="mail">
+            <span class="ios4-icon-tile is-blue"><img src="./assets/icons/mail.svg" alt="" /></span>
+            <span class="ios4-app-label">Mail</span>
+          </button>
+          <button type="button" class="ios4-app-icon" data-ios4-launch="safari">
+            <span class="ios4-icon-tile is-blue"><img src="./assets/icons/safari.svg" alt="" /></span>
+            <span class="ios4-app-label">Safari</span>
+          </button>
+          <button type="button" class="ios4-app-icon" data-ios4-launch="preview" data-ios4-path="/Links/Socials.txt">
+            <span class="ios4-icon-tile is-orange"><img src="./assets/icons/link.svg" alt="" /></span>
+            <span class="ios4-app-label">Links</span>
+          </button>
+        </nav>
+      </div>
     </section>
 
     <!-- iOS 4 Active App Navigation Bar (mobile <= 768px) -->
