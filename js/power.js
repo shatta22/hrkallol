@@ -27,7 +27,7 @@ export class PowerController {
 
     const bodyHTML = `
       <div style="flex:1;padding:22px 24px;text-align:center;background:linear-gradient(180deg,#f7f9fc,#e8edf4);">
-        <img src="./assets/icons/finder.svg" alt="" width="64" height="64" style="margin-bottom:8px;" />
+        <img src="./assets/photos/kallol-portrait.jpg" alt="Hashibur Reza Kallol" width="76" height="76" style="margin-bottom:8px;border-radius:50%;object-fit:cover;border:2px solid #ffffff;box-shadow:0 4px 12px rgba(0,0,0,0.22);" />
         <h2 style="margin:0 0 2px;font-size:19px;">Mac OS X Leopard</h2>
         <p style="margin:0 0 14px;font-size:12px;color:#515a68;">Version 10.5.8 • Archival Portfolio Edition</p>
         <div style="text-align:left;background:#ffffff;border:1px solid #cfd6e0;border-radius:6px;padding:12px 14px;font-size:12px;line-height:1.55;margin-bottom:14px;">

@@ -84,6 +84,10 @@ export class FinderApp {
             <img src="./assets/icons/music.svg" alt="" />
             <span>Music &amp; Poetry</span>
           </button>
+          <button type="button" class="sidebar-item" data-sidebar-path="/Photos">
+            <img src="./assets/icons/preview.svg" alt="" />
+            <span>Photos</span>
+          </button>
           <button type="button" class="sidebar-item" data-sidebar-path="/Links">
             <img src="./assets/icons/link.svg" alt="" />
             <span>Links</span>

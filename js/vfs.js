@@ -33,6 +33,7 @@ export const DEFAULT_VFS_ROOT = {
           year: "2009–Present",
           role: "Film Director, Journalist, Media Executive, Writer & Poet",
           status: "Active",
+          imageUrl: "./assets/photos/kallol-portrait.jpg",
           modified: "Dec 19, 2026",
           summary: "Bangladeshi film director, journalist, media executive, writer, and poet.",
           paragraphs: [
@@ -129,6 +130,7 @@ export const DEFAULT_VFS_ROOT = {
           year: "2011",
           role: "Writer & Director",
           status: "Released",
+          imageUrl: "./assets/photos/andho-nirangam-still.jpg",
           youtubeId: "OwuZB4M2TtQ",
           youtubeUrl: "https://youtu.be/OwuZB4M2TtQ?si=-6U71g6sEFetfG5u",
           modified: "Dec 19, 2026",
@@ -153,6 +155,7 @@ export const DEFAULT_VFS_ROOT = {
           year: "2017",
           role: "Director",
           status: "Released — Bachsas Award Winner",
+          imageUrl: "./assets/photos/swatta-still.jpg",
           youtubeId: "TFcPm0EEQnI",
           youtubeUrl: "https://youtu.be/TFcPm0EEQnI?si=isVPVEh05eAHbuh7",
           modified: "Dec 19, 2026",
@@ -285,6 +288,7 @@ export const DEFAULT_VFS_ROOT = {
           year: "2017",
           role: "Lyricist & Film Director (Swatta)",
           status: "Soundtrack Release",
+          imageUrl: "./assets/photos/ami-toke-chai-still.jpg",
           youtubeId: "eBgK7dYcjVo",
           youtubeUrl: "https://youtu.be/eBgK7dYcjVo?si=lny8hKbGcKEpmeiC",
           modified: "Dec 19, 2026",
@@ -347,6 +351,84 @@ export const DEFAULT_VFS_ROOT = {
           highlights: [
             "Includes selections from Attoprotikriti (আত্মপ্রতিকৃতি)",
             "Manuscripts, film lyrics, and poetic notebooks"
+          ]
+        }
+      ]
+    },
+    {
+      id: "photos",
+      name: "Photos",
+      path: "/Photos",
+      type: "folder",
+      kind: "Folder",
+      modified: "Dec 19, 2026",
+      children: [
+        {
+          id: "kallol-portrait-photo",
+          name: "Hashibur-Reza-Kallol.jpg",
+          path: "/Photos/Hashibur-Reza-Kallol.jpg",
+          type: "file",
+          category: "document",
+          kind: "Archival Portrait",
+          year: "Portrait",
+          role: "Hashibur Reza Kallol",
+          status: "Archival Plate",
+          imageUrl: "./assets/photos/kallol-portrait.jpg",
+          modified: "Dec 19, 2026",
+          summary: "Portrait of Bangladeshi film director, journalist, and poet Hashibur Reza Kallol.",
+          paragraphs: [
+            "Official portrait from Hashibur Reza Kallol's public YouTube archive (@HashiburRezaKallol0)."
+          ]
+        },
+        {
+          id: "swatta-still-photo",
+          name: "Swatta-Film-Still.jpg",
+          path: "/Photos/Swatta-Film-Still.jpg",
+          type: "file",
+          category: "film",
+          kind: "Film Still",
+          year: "2017",
+          role: "Swatta (Director: Hashibur Reza Kallol)",
+          status: "Archival Plate",
+          imageUrl: "./assets/photos/swatta-still.jpg",
+          modified: "Dec 19, 2026",
+          summary: "Archival still from the 2017 feature film Swatta.",
+          paragraphs: [
+            "Archival frame from Swatta (2017), directed by Hashibur Reza Kallol."
+          ]
+        },
+        {
+          id: "andho-nirangam-still-photo",
+          name: "Andho-Nirangam-Still.jpg",
+          path: "/Photos/Andho-Nirangam-Still.jpg",
+          type: "file",
+          category: "film",
+          kind: "Film Still",
+          year: "2011",
+          role: "Andho Nirangam (Director: Hashibur Reza Kallol)",
+          status: "Archival Plate",
+          imageUrl: "./assets/photos/andho-nirangam-still.jpg",
+          modified: "Dec 19, 2026",
+          summary: "Archival still from the 2011 docu-fiction Andho Nirangam.",
+          paragraphs: [
+            "Archival frame from Andho Nirangam (2011), written and directed by Hashibur Reza Kallol."
+          ]
+        },
+        {
+          id: "ami-toke-chai-still-photo",
+          name: "Ami-Toke-Chai-Still.jpg",
+          path: "/Photos/Ami-Toke-Chai-Still.jpg",
+          type: "file",
+          category: "music",
+          kind: "Music Video Still",
+          year: "2017",
+          role: "Swatta Soundtrack",
+          status: "Archival Plate",
+          imageUrl: "./assets/photos/ami-toke-chai-still.jpg",
+          modified: "Dec 19, 2026",
+          summary: "Archival still from Ami Toke Chai (Swatta soundtrack).",
+          paragraphs: [
+            "Archival frame from Ami Toke Chai, composed by Bappa Mazumder for Swatta (2017)."
           ]
         }
       ]
