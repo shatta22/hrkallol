@@ -157,7 +157,13 @@ function boot() {
     windowManager: wm,
     onOpenFile: (node) => launchApp("preview", node),
     onOpenFolder: (path) => launchApp("finder", path),
-    onOpenMail: () => launchApp("mail")
+    onOpenMail: () => launchApp("mail"),
+    onReset: () => {
+      trashCtrl.emptyTrash();
+      finderApp.navigateTo("/", false);
+      previewApp.refreshFileList();
+      showToast("Portfolio reset to default archive.");
+    }
   });
 
   const trashCtrl = new TrashController({

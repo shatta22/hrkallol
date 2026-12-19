@@ -1,4 +1,4 @@
-import { CONTACT_EMAIL, getNodeByPath, listDirectory } from "../vfs.js";
+import { CONTACT_EMAIL, getNodeByPath, listDirectory, resetVfs } from "../vfs.js";
 
 /**
  * Sandboxed Read-Only Terminal Application
@@ -6,11 +6,12 @@ import { CONTACT_EMAIL, getNodeByPath, listDirectory } from "../vfs.js";
  * Supports: help, ls, cd, pwd, cat, open, awards, contact, clear, and up/down history.
  */
 export class TerminalApp {
-  constructor({ windowManager, onOpenFile, onOpenFolder, onOpenMail }) {
+  constructor({ windowManager, onOpenFile, onOpenFolder, onOpenMail, onReset }) {
     this.wm = windowManager;
     this.onOpenFile = onOpenFile;
     this.onOpenFolder = onOpenFolder;
     this.onOpenMail = onOpenMail;
+    this.onReset = onReset;
     this.windowId = "terminal-main";
     this.cwd = "/";
     this.history = [];
@@ -150,6 +151,7 @@ export class TerminalApp {
             "  open <target> Open a file in Preview or folder in Finder",
             "  awards        Show Bachsas Award & Jury Chairman highlights",
             "  contact       Show contact email & open Mail",
+            "  reset         Reset all custom VFS & Trash changes to defaults",
             "  clear         Clear terminal output"
           ].join("\n")
         );
@@ -253,6 +255,17 @@ export class TerminalApp {
       case "contact":
         this.#appendLine(winEl, `Direct Email: ${CONTACT_EMAIL}\nOpening Mail…`);
         this.onOpenMail?.();
+        break;
+
+      case "reset":
+        resetVfs();
+        this.cwd = "/";
+        {
+          const cwdEl = winEl.querySelector(".terminal-cwd");
+          if (cwdEl) cwdEl.textContent = "/";
+        }
+        this.onReset?.();
+        this.#appendLine(winEl, "Reset complete: all VFS & Trash changes restored to defaults.");
         break;
 
       case "clear":
