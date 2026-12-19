@@ -125,6 +125,11 @@
         <span aria-hidden="true">♫</span>
         <span id="now-playing-title">Now Playing</span>
       </button>
+      <button type="button" id="sound-toggle-btn" class="menu-sound-btn" title="Toggle System Sound Effects" aria-label="Toggle System Sound Effects" aria-pressed="true">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z"/>
+        </svg>
+      </button>
       <span class="menu-status-pill" title="Mac OS X 10.5.8">10.5</span>
       <time id="menu-clock" class="menu-clock" aria-live="polite"></time>
       <div class="spotlight-wrap">
@@ -179,6 +184,9 @@
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h11.17l-4.58-4.59L12 5l7 7-7 7-1.41-1.41L15.17 13H4z"/></svg>
           </div>
         </div>
+        <div style="text-align:center;margin-top:10px;">
+          <button type="button" id="ios4-quick-unlock-btn" class="ios4-nav-btn" style="height:26px;font-size:11px;opacity:0.88;">Unlock</button>
+        </div>
       </footer>
     </section>
 
@@ -196,10 +204,11 @@
         <span id="ios4-cc-network">Network: Checking…</span>
         <span id="ios4-cc-power">Battery: Checking…</span>
       </div>
-      <div class="ios4-cc-actions">
+      <div class="ios4-cc-actions" style="grid-template-columns:repeat(4,1fr);">
         <button type="button" class="ios4-cc-btn" data-cc-action="now-playing">Now Playing</button>
         <button type="button" class="ios4-cc-btn" data-cc-action="settings">Wallpaper</button>
-        <button type="button" class="ios4-cc-btn" data-cc-action="lock">Lock Screen</button>
+        <button type="button" class="ios4-cc-btn" data-cc-action="sound" id="ios4-cc-sound-btn">Sound: On</button>
+        <button type="button" class="ios4-cc-btn" data-cc-action="lock">Lock</button>
       </div>
     </section>
 

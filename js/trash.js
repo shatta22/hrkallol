@@ -1,4 +1,5 @@
 import { VFS_ROOT, getIconForNode, getNodeByPath, saveVfs } from "./vfs.js";
+import { soundFX } from "./sound.js";
 
 const TRASH_STORAGE_KEY = "hrk_leopard_trash_v1";
 
@@ -101,6 +102,7 @@ export class TrashController {
     saveVfs(VFS_ROOT);
     this.#save();
     this.render();
+    soundFX.trash();
     if (this.onVfsChanged) this.onVfsChanged();
     if (this.onToast) this.onToast(`Moved “${removed.name}” to Trash (⌘Z to Undo)`);
     return true;
@@ -118,6 +120,7 @@ export class TrashController {
     saveVfs(VFS_ROOT);
     this.#save();
     this.render();
+    soundFX.trash();
     if (this.onVfsChanged) this.onVfsChanged();
     if (this.onToast) this.onToast(`Restored “${entry.node.name}”`);
     return true;
@@ -145,6 +148,7 @@ export class TrashController {
     this.items = [];
     this.undoStack = [];
     this.confirmEmpty = false;
+    soundFX.trash();
     this.#save();
     this.render();
     if (this.onToast) this.onToast("Trash emptied.");

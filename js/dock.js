@@ -1,3 +1,5 @@
+import { soundFX } from "./sound.js";
+
 /**
  * Reflective 3D Dock Controller
  * Handles hover magnification, click bounce animation, running dots, app launch, and minimized window restore.
@@ -19,6 +21,7 @@ export class DockController {
     items.forEach((item) => {
       item.addEventListener("click", () => {
         const appId = item.dataset.app;
+        soundFX.open();
         this.bounce(appId);
         if (this.onLaunchApp) {
           this.onLaunchApp(appId);

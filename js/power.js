@@ -1,4 +1,5 @@
 import { getNodeByPath } from "./vfs.js";
+import { soundFX } from "./sound.js";
 
 /**
  * Power & System Controller
@@ -94,6 +95,7 @@ export class PowerController {
 
   restart() {
     this.state = "boot";
+    soundFX.chime();
     this.overlayEl.hidden = false;
     this.overlayEl.className = "power-overlay is-boot";
     this.overlayEl.innerHTML = `

@@ -166,6 +166,27 @@
   color: #262d38;
 }
 
+.menu-sound-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 18px;
+  padding: 0;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: #1f252e;
+}
+
+.menu-sound-btn:hover {
+  background: rgba(46, 119, 208, 0.18);
+}
+
+.menu-sound-btn.is-muted {
+  opacity: 0.45;
+}
+
 .menu-clock {
   font-size: 12px;
   font-weight: 500;

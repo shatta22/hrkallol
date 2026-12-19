@@ -1,4 +1,5 @@
 import { getNodeByPath, searchVfs, getIconForNode } from "./vfs.js";
+import { soundFX } from "./sound.js";
 
 /**
  * iOS 4 (iPhone OS 4) Mobile Experience Controller
@@ -57,12 +58,20 @@ export class MobileIOS4Controller {
     this.#bindControlCenter();
     this.#bindPages();
 
-    document.getElementById("ios4-home-btn")?.addEventListener("click", () => this.showHome());
-    document.getElementById("ios4-lock-btn")?.addEventListener("click", () => this.showLockScreen());
+    document.getElementById("ios4-home-btn")?.addEventListener("click", () => {
+      soundFX.click();
+      this.showHome();
+    });
+    document.getElementById("ios4-lock-btn")?.addEventListener("click", () => {
+      soundFX.lock();
+      this.showLockScreen();
+    });
+    document.getElementById("ios4-quick-unlock-btn")?.addEventListener("click", () => this.unlock());
 
     // Bind SpringBoard & Dock icons
     document.querySelectorAll("[data-ios4-launch]").forEach((btn) => {
       btn.addEventListener("click", () => {
+        soundFX.open();
         const target = btn.dataset.ios4Launch;
         const path = btn.dataset.ios4Path;
 
@@ -252,16 +261,30 @@ export class MobileIOS4Controller {
       document.getElementById("desktop-stage").style.filter = `brightness(${val})`;
     });
 
+    const soundBtn = document.getElementById("ios4-cc-sound-btn");
+    if (soundBtn) {
+      soundBtn.textContent = soundFX.enabled ? "Sound: On" : "Sound: Off";
+    }
+
     document.querySelectorAll("[data-cc-action]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const act = btn.dataset.ccAction;
+        if (act === "sound") {
+          const next = soundFX.toggle();
+          if (soundBtn) soundBtn.textContent = next ? "Sound: On" : "Sound: Off";
+          if (next) soundFX.click();
+          return;
+        }
         if (this.ccEl) this.ccEl.hidden = true;
         if (act === "lock") {
+          soundFX.lock();
           this.showLockScreen();
         } else if (act === "settings") {
+          soundFX.open();
           this.showApp("Settings");
           this.onOpenPreferences?.();
         } else if (act === "now-playing") {
+          soundFX.open();
           this.showApp("iTunes");
           this.onOpenFile?.(getNodeByPath("/Music-and-Poetry/Ami-Toke-Chai.txt"));
         }
@@ -316,6 +339,7 @@ export class MobileIOS4Controller {
 
   unlock() {
     if (!this.lockScreenEl) return;
+    soundFX.unlock();
     this.lockScreenEl.classList.add("is-unlocking");
     setTimeout(() => {
       this.lockScreenEl.hidden = true;

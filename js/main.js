@@ -12,6 +12,7 @@ import { TerminalApp } from "./apps/terminal.js";
 import { PreferencesApp, applySavedWallpaper } from "./apps/preferences.js";
 import { GetInfoApp } from "./apps/get-info.js";
 import { MobileIOS4Controller } from "./mobile-ios4.js";
+import { soundFX } from "./sound.js";
 
 const APP_DISPLAY_NAMES = {
   finder: "Finder",
@@ -61,6 +62,21 @@ function boot() {
   const nowPlayingTitle = document.getElementById("now-playing-title");
   const powerOverlayEl = document.getElementById("power-overlay");
   const toastEl = document.getElementById("desktop-toast");
+
+  const soundToggleBtn = document.getElementById("sound-toggle-btn");
+  if (soundToggleBtn) {
+    const syncSoundBtn = () => {
+      soundToggleBtn.classList.toggle("is-muted", !soundFX.enabled);
+      soundToggleBtn.setAttribute("aria-pressed", String(soundFX.enabled));
+    };
+    syncSoundBtn();
+    soundToggleBtn.addEventListener("click", () => {
+      const next = soundFX.toggle();
+      syncSoundBtn();
+      if (next) soundFX.click();
+      showToast(next ? "Sound Effects On" : "Sound Effects Muted");
+    });
+  }
 
   let toastTimer = null;
   function showToast(msg) {
