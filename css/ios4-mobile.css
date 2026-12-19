@@ -542,6 +542,7 @@
   }
 
   .leopard-window {
+    display: none !important;
     flex: 1;
     border: none !important;
     border-radius: 0 !important;
@@ -549,6 +550,10 @@
     margin: 0 !important;
     min-height: 0 !important;
     height: 100% !important;
+  }
+
+  .leopard-window.is-mobile-active {
+    display: flex !important;
   }
 
   .window-title-row,
