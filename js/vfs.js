@@ -81,14 +81,14 @@ export const DEFAULT_VFS_ROOT = {
           role: "Author & Poet",
           status: "Published Archive",
           modified: "Dec 19, 2026",
-          summary: "Attoprotikriti (আত্মপ্রতিকৃতি) — reflective literary and autobiographical archive.",
+          summary: "Attoprotikriti (আত্মপ্রতিকৃতি) — কাব্যগ্রন্থ ও কল্যাণী কাজী’র আশীর্বাদ বাণী।",
           paragraphs: [
-            "Attoprotikriti (আত্মপ্রতিকৃতি) brings together Hashibur Reza Kallol's reflective prose, poetic self-portraits, and creative meditations on cinema, society, and memory.",
-            "The work traces the intersection of visual journalism, Baul philosophy, and contemporary Bengali literary expression."
+            "“আত্মপ্রতিকৃতি” বইয়ের ফ্ল্যাপের লেখা — জাতীয় কবি কাজী নজরুল ইসলামের পুত্রবধূ কল্যাণী কাজী’র আশীর্বাদ বাণী :",
+            "কবির ব্যক্তি হৃদয়ের অনুভূতির প্রকাশনার গতিই কবির মূল অবলম্বন। এই কথাই মনে পড়লো কল্লোলের কবিতা পাঠ করে। ক্ষুদ্র কিন্তু পূর্ণাঙ্গ ও নিটোল একটা কাব্যগ্রন্থে কবি আমাদের সামনে উপস্থিত করেছেন কিছু কবিতা, যেগুলো তাঁর হৃদয়ের প্রগাঢ় উজ্জ্বল অনুভূতির বাষ্পে ভরানো। কবিতাগুলির আন্তরিকতা অনুভব করার মত। একটা সংবেদনশীল মনের স্পর্শে লেখাগুলি অনুভূতি-গম্য হয়ে উঠেছে। আন্তরিক লেখাগুলি পাঠক-পাঠিকার হৃদয় ও মনে পৌঁছে যাবে বলে আশা রাখি।"
           ],
           highlights: [
-            "Title: Attoprotikriti (আত্মপ্রতিকৃতি)",
-            "Themes: Self-portrait, cinema, memory, and Bengali poetics"
+            "বই: আত্মপ্রতিকৃতি (Attoprotikriti)",
+            "আশীর্বাদ বাণী: কল্যাণী কাজী (জাতীয় কবি কাজী নজরুল ইসলামের পুত্রবধূ)"
           ]
         },
         {
@@ -292,19 +292,19 @@ export const DEFAULT_VFS_ROOT = {
           youtubeId: "eBgK7dYcjVo",
           youtubeUrl: "https://youtu.be/eBgK7dYcjVo?si=lny8hKbGcKEpmeiC",
           modified: "Dec 19, 2026",
-          summary: "\"Ami Toke Chai\" — Swatta soundtrack (music by Bappa Mazumder).",
+          summary: "\"আমি তোকে ছুঁতে চাই\" (Ami Toke Chute Chai) — Swatta soundtrack (music by Bappa Mazumder).",
           paragraphs: [
-            "\"Ami Toke Chai\" is a signature track from the 2017 feature film Swatta, composed by Bappa Mazumder.",
-            "Play directly below via embedded YouTube playback or read the accompanying stanza panel."
+            "\"আমি তোকে ছুঁতে চাই\" (Ami Toke Chute Chai) is a signature track from the 2017 feature film Swatta, composed by Bappa Mazumder."
           ],
           stanzas: [
-            "আমি তোকে চাই, শুধু তোকে চাই,\nএই মনের গহীনে তোরই ছায়া পাই।",
-            "নীরব প্রহরে, সুরের আবেশে,\nতোরই নামে পথ চলি দূরদেশে।"
+            "আমি তোকে ছুঁতে চাই, হাতে কিংবা অজুহাতে\nআমি তোকে পেতে চাই, অভিমানের ভাষাতে\nআমি তোকে পেতে চাই, ভর দুপুর আর জোৎস্না রাতে\nআমি তোকে পেতে চাই, ঘৃণা আর আঘাতে",
+            "আমি তোকে পেতে চাই, বই খাতার সব পাতাতে\nআমি তোকে পেতে চাই, জীবনটাকে সাজাতে\nআমি তোকে পেতে চাই, ভর দুপুর আর জোৎস্না রাতে\nআমি তোকে পেতে চাই, ঘৃণা আর আঘাতে",
+            "আমি তোকে পেতে চাই, আমার মাঝের শূন্যতায়\nআমি তোকে পেতে চাই, পূর্ণতা অপূর্ণতায়\nআমি তোকে পেতে চাই, ভর দুপুর আর জোৎস্না রাতে\nআমি তোকে পেতে চাই, ঘৃণা আর আঘাতে"
           ],
           highlights: [
+            "Song: আমি তোকে ছুঁতে চাই (Ami Toke Chute Chai)",
             "Film: Swatta (2017)",
-            "Music: Bappa Mazumder",
-            "Direct YouTube Playback Enabled"
+            "Music: Bappa Mazumder"
           ]
         },
         {
@@ -313,21 +313,18 @@ export const DEFAULT_VFS_ROOT = {
           path: "/Music-and-Poetry/Jiboner-Gan-Gai.txt",
           type: "file",
           category: "music",
-          kind: "Music & Lyrics",
+          kind: "Music Archive",
           year: "Archival Track",
           role: "Lyricist & Collaborator",
           status: "Soundtrack Archive",
           modified: "Dec 19, 2026",
           summary: "Collaboration featuring Belal Khan & Samina Chowdhury.",
           paragraphs: [
-            "\"Jiboner Gan Gai\" brings together Belal Khan and Samina Chowdhury in a lyrical celebration of life and resilience."
-          ],
-          stanzas: [
-            "জীবনের গান গাই, আলোর পথে যাই,\nহারানো দিনের মাঝে নতুন সকাল পাই।"
+            "\"Jiboner Gan Gai\" brings together Belal Khan and Samina Chowdhury."
           ],
           highlights: [
             "Artists: Belal Khan & Samina Chowdhury",
-            "Category: Music & Lyrics Archive"
+            "Category: Music Archive"
           ]
         },
         {
@@ -336,21 +333,19 @@ export const DEFAULT_VFS_ROOT = {
           path: "/Music-and-Poetry/Poetry-and-Notes.txt",
           type: "file",
           category: "music",
-          kind: "Manuscripts & Lyrics",
+          kind: "Manuscripts & Poetry",
           year: "Archive",
           role: "Writer & Poet",
           status: "Literary Archive",
           modified: "Dec 19, 2026",
-          summary: "Collected poetry, manuscripts, and lyrical works including Attoprotikriti (আত্মপ্রতিকৃতি).",
+          summary: "Collected poetry and foreword for Attoprotikriti (আত্মপ্রতিকৃতি).",
           paragraphs: [
-            "Dedicated archive for Hashibur Reza Kallol's published poetry, manuscripts, and film lyrics, including selections from Attoprotikriti (আত্মপ্রতিকৃতি)."
-          ],
-          stanzas: [
-            "শব্দের ভেতর ছবি আঁকি,\nনীরবতায় গল্প রাখি।"
+            "“আত্মপ্রতিকৃতি” বইয়ের ফ্ল্যাপের লেখা — জাতীয় কবি কাজী নজরুল ইসলামের পুত্রবধূ কল্যাণী কাজী’র আশীর্বাদ বাণী :",
+            "কবির ব্যক্তি হৃদয়ের অনুভূতির প্রকাশনার গতিই কবির মূল অবলম্বন। এই কথাই মনে পড়লো কল্লোলের কবিতা পাঠ করে। ক্ষুদ্র কিন্তু পূর্ণাঙ্গ ও নিটোল একটা কাব্যগ্রন্থে কবি আমাদের সামনে উপস্থিত করেছেন কিছু কবিতা, যেগুলো তাঁর হৃদয়ের প্রগাঢ় উজ্জ্বল অনুভূতির বাষ্পে ভরানো। কবিতাগুলির আন্তরিকতা অনুভব করার মত। একটা সংবেদনশীল মনের স্পর্শে লেখাগুলি অনুভূতি-গম্য হয়ে উঠেছে। আন্তরিক লেখাগুলি পাঠক-পাঠিকার হৃদয় ও মনে পৌঁছে যাবে বলে আশা রাখি।"
           ],
           highlights: [
-            "Includes selections from Attoprotikriti (আত্মপ্রতিকৃতি)",
-            "Manuscripts, film lyrics, and poetic notebooks"
+            "কাব্যগ্রন্থ: আত্মপ্রতিকৃতি (Attoprotikriti)",
+            "আশীর্বাদ বাণী: কল্যাণী কাজী"
           ]
         }
       ]
