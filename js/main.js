@@ -510,7 +510,7 @@ function boot() {
   } else {
     launchApp("finder", "/");
     if (mobileIOS4?.isMobile()) {
-      mobileIOS4.showHome();
+      mobileIOS4.showLockScreen();
     }
   }
 }

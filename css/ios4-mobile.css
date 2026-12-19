@@ -1,11 +1,13 @@
 /* =========================================================
    iOS 4 (iPhone OS 4) Mobile UI (<= 768px)
-   Water Droplets Wallpaper, Glossy Tiles, Page Dots & 3D Dock
+   Lock Screen, Multi-Page SpringBoard, Control Center & 3D Dock
    ========================================================= */
 
 .ios4-status-bar,
+.ios4-lock-screen,
 .ios4-home-screen,
-.ios4-app-navbar {
+.ios4-app-navbar,
+.ios4-control-center {
   display: none;
 }
 
@@ -38,7 +40,7 @@
     left: 0;
     right: 0;
     height: 22px;
-    z-index: 9500;
+    z-index: 9800;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -49,6 +51,7 @@
     font-size: 11px;
     font-weight: 700;
     text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.8);
+    cursor: pointer;
   }
 
   .ios4-status-left,
@@ -56,7 +59,7 @@
     display: flex;
     align-items: center;
     gap: 5px;
-    min-width: 82px;
+    min-width: 90px;
   }
 
   .ios4-status-right {
@@ -64,9 +67,10 @@
     font-size: 10.5px;
   }
 
-  .ios4-wifi {
-    font-size: 11px;
-    opacity: 0.95;
+  .ios4-wifi-svg {
+    width: 13px;
+    height: 11px;
+    display: block;
   }
 
   .ios4-battery {
@@ -85,10 +89,11 @@
   }
 
   .ios4-battery-fill {
-    width: 92%;
+    width: 90%;
     height: 100%;
     background: linear-gradient(180deg, #b6f59e, #54c93a);
     border-radius: 1px;
+    transition: width 0.3s ease;
   }
 
   .ios4-battery-tip {
@@ -98,13 +103,167 @@
     border-radius: 0 1px 1px 0;
   }
 
-  /* ---------- iOS 4 SpringBoard Home Screen ---------- */
+  /* ---------- iOS 4 Lock Screen (Slide to Unlock) ---------- */
+  .ios4-lock-screen {
+    position: fixed;
+    inset: 22px 0 0 0;
+    z-index: 9600;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: url("../assets/ios4-wallpaper.svg") center center / cover no-repeat;
+    transition: opacity 0.35s ease, transform 0.35s ease;
+  }
+
+  .ios4-lock-screen[hidden] {
+    display: none !important;
+  }
+
+  .ios4-lock-screen.is-unlocking {
+    opacity: 0;
+    transform: scale(1.04);
+    pointer-events: none;
+  }
+
+  .ios4-lock-header {
+    padding: 20px 16px 18px;
+    text-align: center;
+    background: linear-gradient(180deg, rgba(16, 20, 26, 0.72), rgba(10, 12, 16, 0.56));
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.75);
+  }
+
+  .ios4-lock-time {
+    font-family: "Helvetica Neue", -apple-system, sans-serif;
+    font-size: 62px;
+    font-weight: 200;
+    line-height: 1.02;
+    letter-spacing: -1px;
+  }
+
+  .ios4-lock-date {
+    margin-top: 4px;
+    font-size: 15px;
+    font-weight: 400;
+    opacity: 0.92;
+  }
+
+  .ios4-lock-footer {
+    padding: 18px 20px calc(22px + env(safe-area-inset-bottom, 0px));
+    background: linear-gradient(180deg, rgba(20, 24, 30, 0.65), rgba(8, 10, 14, 0.88));
+    border-top: 1px solid rgba(255, 255, 255, 0.22);
+  }
+
+  .ios4-slide-track {
+    position: relative;
+    height: 52px;
+    border-radius: 11px;
+    background: linear-gradient(180deg, #101318 0%, #242933 100%);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.85);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    touch-action: none;
+  }
+
+  .ios4-slide-text {
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+    padding-left: 44px;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.35) 0%, #ffffff 50%, rgba(255, 255, 255, 0.35) 100%);
+    background-size: 200% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: ios4-shimmer 2.4s infinite linear;
+    pointer-events: none;
+  }
+
+  @keyframes ios4-shimmer {
+    0% { background-position: 100% 0; }
+    100% { background-position: -100% 0; }
+  }
+
+  .ios4-slide-knob {
+    position: absolute;
+    left: 4px;
+    top: 4px;
+    width: 66px;
+    height: 42px;
+    border-radius: 8px;
+    background: linear-gradient(180deg, #f9fafc 0%, #d2d7df 50%, #afb6c2 100%);
+    border: 1px solid rgba(0, 0, 0, 0.45);
+    box-shadow: inset 0 1px 0 #ffffff, 0 2px 5px rgba(0, 0, 0, 0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: grab;
+  }
+
+  .ios4-slide-knob svg {
+    width: 24px;
+    height: 24px;
+    fill: #545b66;
+  }
+
+  /* ---------- iOS 4 Control Center Sheet ---------- */
+  .ios4-control-center {
+    position: fixed;
+    top: 22px;
+    left: 0;
+    right: 0;
+    z-index: 9700;
+    padding: 14px 16px 18px;
+    background: rgba(24, 28, 36, 0.92);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.55);
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .ios4-control-center[hidden] {
+    display: none !important;
+  }
+
+  .ios4-cc-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 12.5px;
+  }
+
+  .ios4-cc-actions {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+
+  .ios4-cc-btn {
+    padding: 8px 6px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+    font-size: 11.5px;
+    font-weight: 600;
+  }
+
+  /* ---------- iOS 4 Multi-Page SpringBoard ---------- */
   .ios4-home-screen {
     flex: 1;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    padding: 12px 14px 0;
+    padding-top: 8px;
     overflow: hidden;
   }
 
@@ -112,15 +271,36 @@
     display: none !important;
   }
 
+  .ios4-pages-track {
+    flex: 1;
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .ios4-pages-track::-webkit-scrollbar {
+    display: none;
+  }
+
+  .ios4-page {
+    flex: 0 0 100%;
+    width: 100%;
+    scroll-snap-align: start;
+    padding: 6px 14px 10px;
+    overflow-y: auto;
+  }
+
   .ios4-spotlight-bar {
     display: flex;
     align-items: center;
     gap: 7px;
-    padding: 5px 12px;
+    padding: 6px 12px;
     border-radius: 999px;
-    background: rgba(255, 255, 255, 0.88);
+    background: rgba(255, 255, 255, 0.9);
     border: 1px solid rgba(40, 48, 58, 0.45);
-    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.3), 0 1px 0 rgba(255, 255, 255, 0.45);
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.3);
     margin-bottom: 12px;
   }
 
@@ -129,7 +309,7 @@
     border: none;
     outline: none;
     background: transparent;
-    font-size: 12.5px;
+    font-size: 13px;
     color: #1a1d22;
   }
 
@@ -138,8 +318,6 @@
     grid-template-columns: repeat(4, 1fr);
     gap: 14px 8px;
     align-content: start;
-    overflow-y: auto;
-    padding: 2px 2px 10px;
   }
 
   .ios4-app-icon {
@@ -180,7 +358,6 @@
     filter: brightness(0.82);
   }
 
-  /* Classic iOS 4 curved glass gloss */
   .ios4-icon-tile::after {
     content: "";
     position: absolute;
@@ -257,11 +434,17 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 7px;
+    gap: 8px;
     padding: 4px 0 8px;
-    color: rgba(255, 255, 255, 0.92);
-    font-size: 10px;
-    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.7);
+  }
+
+  .ios4-dot-btn {
+    border: none;
+    background: transparent;
+    padding: 2px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
   }
 
   .ios4-dot {
@@ -271,14 +454,13 @@
     background: rgba(255, 255, 255, 0.42);
   }
 
-  .ios4-dot.is-active {
+  .ios4-dot-btn.is-active .ios4-dot {
     background: #ffffff;
   }
 
   /* iOS 4 3D Perspective Glass Dock */
   .ios4-dock {
     position: relative;
-    margin: 0 -14px;
     padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
     display: grid;
     grid-template-columns: repeat(4, 1fr);
